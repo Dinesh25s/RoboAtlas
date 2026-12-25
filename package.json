@@ -1,0 +1,13 @@
+{
+  "name": "roboatlas",
+  "version": "0.1.0",
+  "private": false,
+  "license": "MIT",
+  "description": "Maintained RoboAtlas catalog of robotics stacks, books, courses, and papers.",
+  "scripts": {
+    "sync": "node scripts/sync-from-site.mjs",
+    "validate": "node scripts/validate.mjs",
+    "generate": "node scripts/generate-readme.mjs",
+    "check": "npm run validate && npm run generate"
+  }
+}

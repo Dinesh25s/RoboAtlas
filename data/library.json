@@ -1,0 +1,564 @@
+{
+  "checked": "2026-12-25",
+  "topics": [
+    { "id": "foundations", "label": "Foundations" },
+    { "id": "math", "label": "Math" },
+    { "id": "courses", "label": "Courses" },
+    { "id": "docs", "label": "Official docs" },
+    { "id": "projects", "label": "Starter projects" },
+    { "id": "books", "label": "Books" },
+    { "id": "directories", "label": "Directories" },
+    { "id": "training", "label": "Paid training" }
+  ],
+  "items": [
+    {
+      "id": "ubuntu-cli",
+      "topic": "foundations",
+      "title": "The Linux command line for beginners",
+      "provider": "Canonical Ubuntu",
+      "url": "https://ubuntu.com/tutorials/command-line-for-beginners",
+      "access": "Free",
+      "note": "Start here if the terminal is new. ROS 2 installs and launches assume you can read a shell command."
+    },
+    {
+      "id": "wsl-install",
+      "topic": "foundations",
+      "title": "Install WSL",
+      "provider": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/windows/wsl/install",
+      "access": "Free",
+      "note": "Windows path to a Linux environment. Check the ROS 2 install docs for the Ubuntu release that matches the distro you chose."
+    },
+    {
+      "id": "pro-git",
+      "topic": "foundations",
+      "title": "Pro Git",
+      "provider": "Git",
+      "url": "https://git-scm.com/book/en/v2",
+      "access": "Open text",
+      "note": "Version control for robot code, configs, and recorded bags. Commit a working state before a bring-up change."
+    },
+    {
+      "id": "python-tutorial",
+      "topic": "foundations",
+      "title": "The Python Tutorial",
+      "provider": "Python Software Foundation",
+      "url": "https://docs.python.org/3/tutorial/",
+      "access": "Free",
+      "note": "The usual first language for ROS 2 scripts, notebooks, and learning code."
+    },
+    {
+      "id": "learncpp",
+      "topic": "foundations",
+      "title": "Learn C++",
+      "provider": "LearnCpp.com",
+      "url": "https://www.learncpp.com/",
+      "access": "Free",
+      "note": "Needed once you leave Python nodes and read Nav2, MoveIt, or ros2_control source."
+    },
+    {
+      "id": "docker-learn",
+      "topic": "foundations",
+      "title": "Docker guides",
+      "provider": "Docker",
+      "url": "https://docs.docker.com/learn/",
+      "access": "Free",
+      "note": "Use containers to keep ROS 2, Ubuntu, and simulator versions paired. The workbench matrix can emit a Dockerfile."
+    },
+    {
+      "id": "ros2-jazzy-install",
+      "topic": "foundations",
+      "title": "ROS 2 Jazzy installation",
+      "provider": "Open Robotics",
+      "url": "https://docs.ros.org/en/jazzy/Installation.html",
+      "access": "Free",
+      "note": "Official install steps for a current LTS release. Pair the Ubuntu version in the compatibility matrix before you run them."
+    },
+    {
+      "id": "mit-1806",
+      "topic": "math",
+      "title": "18.06 Linear Algebra",
+      "provider": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "access": "Free",
+      "note": "Vectors, matrices, and least squares. Enough to read transforms, Jacobians, and estimation notes without panic."
+    },
+    {
+      "id": "3b1b-linalg",
+      "topic": "math",
+      "title": "Essence of Linear Algebra",
+      "provider": "3Blue1Brown",
+      "url": "https://www.3blue1brown.com/topics/linear-algebra",
+      "access": "Free",
+      "note": "Visual companion to the matrix algebra used in frames, cameras, and planners."
+    },
+    {
+      "id": "cmu-16811",
+      "topic": "math",
+      "title": "16-811 Math Fundamentals for Robotics",
+      "provider": "Carnegie Mellon University",
+      "url": "https://www.cs.cmu.edu/~me/811/",
+      "access": "Free",
+      "note": "Robotics-facing math course page from Michael Erdmann. Use it after basic linear algebra."
+    },
+    {
+      "id": "modern-robotics-book",
+      "topic": "math",
+      "title": "Modern Robotics",
+      "provider": "Northwestern University",
+      "url": "https://hades.mech.northwestern.edu/index.php/Modern_Robotics",
+      "access": "Open text",
+      "note": "Lynch and Park. Configuration space, kinematics, dynamics, planning, and control. The catalog also keeps this title as a checked stack record."
+    },
+    {
+      "id": "lavalle-planning",
+      "topic": "math",
+      "title": "Planning Algorithms",
+      "provider": "Steven M. LaValle",
+      "url": "https://lavalle.pl/planning/",
+      "access": "Open text",
+      "note": "Motion planning reference. Read the chapters that match the planner you are about to configure."
+    },
+    {
+      "id": "robot-academy",
+      "topic": "courses",
+      "title": "Robot Academy",
+      "provider": "Queensland University of Technology",
+      "url": "https://robotacademy.net.au/",
+      "access": "Free",
+      "note": "Peter Corke’s short lessons on robot geometry, vision, and control. A practical first course if a full university term is too long."
+    },
+    {
+      "id": "modern-robotics-coursera",
+      "topic": "courses",
+      "title": "Modern Robotics specialization",
+      "provider": "Northwestern University on Coursera",
+      "url": "https://www.coursera.org/specializations/modernrobotics",
+      "access": "Course page",
+      "note": "Structured path through the Modern Robotics book. Check the destination page for audit and paid options."
+    },
+    {
+      "id": "stanford-cs223a",
+      "topic": "courses",
+      "title": "CS223A Introduction to Robotics",
+      "provider": "Stanford University",
+      "url": "https://cs.stanford.edu/groups/manips/teaching/cs223a/",
+      "access": "Free",
+      "note": "Kinematics and robot modeling. The older Stanford Engineering Everywhere recording is still online at see.stanford.edu/Course/CS223A."
+    },
+    {
+      "id": "mit-ocw-robotics",
+      "topic": "courses",
+      "title": "MIT OpenCourseWare robotics search",
+      "provider": "MIT",
+      "url": "https://ocw.mit.edu/search/?q=robotics",
+      "access": "Free",
+      "note": "Index of MIT robotics courses. Finish one course rather than opening every result."
+    },
+    {
+      "id": "underactuated",
+      "topic": "courses",
+      "title": "Underactuated Robotics",
+      "provider": "MIT CSAIL",
+      "url": "https://underactuated.csail.mit.edu/",
+      "access": "Open text",
+      "note": "Russ Tedrake. Walking, flying, and manipulation when the robot cannot command every degree of freedom."
+    },
+    {
+      "id": "manipulation-tedrake",
+      "topic": "courses",
+      "title": "Robotic Manipulation",
+      "provider": "MIT CSAIL",
+      "url": "https://manipulation.csail.mit.edu/",
+      "access": "Open text",
+      "note": "Perception, planning, and control for arms. Use this after frames and a simulator are familiar."
+    },
+    {
+      "id": "eth-ros-course",
+      "topic": "courses",
+      "title": "Programming for Robotics — ROS",
+      "provider": "ETH Zurich RSL",
+      "url": "https://rsl.ethz.ch/education-students/lectures/ros.html",
+      "access": "Free",
+      "note": "University ROS programming course page. Check the listed ROS generation before you copy an install command."
+    },
+    {
+      "id": "eth-real-world-robotics",
+      "topic": "courses",
+      "title": "Real World Robotics",
+      "provider": "ETH Zurich",
+      "url": "https://rwr.ethz.ch/",
+      "access": "Free",
+      "note": "Course site for bringing robot software onto real platforms. Read the hardware notes before you treat a lab demo as a field result."
+    },
+    {
+      "id": "eth-amr",
+      "topic": "courses",
+      "title": "Autonomous Mobile Robots",
+      "provider": "ETH Zurich ASL",
+      "url": "https://asl.ethz.ch/education/lectures/autonomous_mobile_robots.html",
+      "access": "Free",
+      "note": "Mobile robot lecture page already recorded on the Ground domain."
+    },
+    {
+      "id": "toronto-csc477",
+      "topic": "courses",
+      "title": "CSC477 Introduction to Mobile Robotics",
+      "provider": "University of Toronto",
+      "url": "https://csc477.github.io/2026F_website/",
+      "access": "Free",
+      "note": "Fall 2026 course site recorded on the Ground domain."
+    },
+    {
+      "id": "stachniss-slam",
+      "topic": "courses",
+      "title": "SLAM course playlist",
+      "provider": "Cyrill Stachniss",
+      "url": "https://www.youtube.com/playlist?list=PLgnQpQtFTOGQECnBvZSV61oxTrkPut-nc",
+      "access": "Free",
+      "note": "Lecture playlist on mapping and localization. Pair it with the SLAM path and a recorded dataset, not a new robot."
+    },
+    {
+      "id": "berkeley-cs287",
+      "topic": "courses",
+      "title": "CS 287 Advanced Robotics",
+      "provider": "UC Berkeley",
+      "url": "https://people.eecs.berkeley.edu/~pabbeel/cs287-fa19/",
+      "access": "Free",
+      "note": "Fall 2019 course archive from Pieter Abbeel. Useful notes; not a current term page."
+    },
+    {
+      "id": "cmu-16884",
+      "topic": "courses",
+      "title": "Deep Learning for Robotics",
+      "provider": "CMU Robotics Institute",
+      "url": "https://16-884.github.io/",
+      "access": "Free",
+      "note": "Take this after a simulator and a perception stack already run. It is not a first robotics course."
+    },
+    {
+      "id": "self-driving-coursera",
+      "topic": "courses",
+      "title": "Self-Driving Cars specialization",
+      "provider": "University of Toronto on Coursera",
+      "url": "https://www.coursera.org/specializations/self-driving-cars",
+      "access": "Course page",
+      "note": "Perception, planning, and control for road vehicles. Check the destination page for access terms."
+    },
+    {
+      "id": "duckietown",
+      "topic": "courses",
+      "title": "Duckietown",
+      "provider": "Duckietown",
+      "url": "https://duckietown.com/",
+      "access": "Course page",
+      "note": "Small autonomous-driving teaching platform with simulation and course material. Check the destination page for hardware and enrolment terms."
+    },
+    {
+      "id": "liege-trs",
+      "topic": "courses",
+      "title": "Teaching robotics with a simulator",
+      "provider": "University of Liège",
+      "url": "https://ulgrobotics.github.io/trs/index.html",
+      "access": "Free",
+      "note": "Open course recipe that starts in simulation. Matches the rule used on this site: finish a simulated workflow before hardware."
+    },
+    {
+      "id": "stanford-aa274a",
+      "topic": "courses",
+      "title": "AA274A Principles of Robot Autonomy I",
+      "provider": "Stanford University",
+      "url": "https://web.stanford.edu/class/aa274a/",
+      "access": "Free",
+      "note": "Autonomy course already recorded on the Space domain."
+    },
+    {
+      "id": "mit-vnav",
+      "topic": "courses",
+      "title": "Visual Navigation for Autonomous Vehicles",
+      "provider": "MIT SPARK Lab",
+      "url": "https://vnav.mit.edu/",
+      "access": "Free",
+      "note": "Visual navigation course already recorded on the Air domain."
+    },
+    {
+      "id": "mit-2680",
+      "topic": "courses",
+      "title": "2.680 Marine Autonomy, Sensing and Communications",
+      "provider": "MIT",
+      "url": "https://oceanai.mit.edu/2.680/syllabus/",
+      "access": "Free",
+      "note": "Marine autonomy syllabus already recorded on the Water domain."
+    },
+    {
+      "id": "ros2-jazzy-docs",
+      "topic": "docs",
+      "title": "ROS 2 Jazzy documentation",
+      "provider": "Open Robotics",
+      "url": "https://docs.ros.org/en/jazzy/",
+      "access": "Free",
+      "note": "Current LTS docs. Start with the beginner tutorials: nodes, topics, services, and packages."
+    },
+    {
+      "id": "ros2-lyrical-docs",
+      "topic": "docs",
+      "title": "ROS 2 Lyrical documentation",
+      "provider": "Open Robotics",
+      "url": "https://docs.ros.org/en/lyrical/",
+      "access": "Free",
+      "note": "Docs for the newer non-LTS release. Use the compatibility matrix before you mix Lyrical with a Jazzy tutorial."
+    },
+    {
+      "id": "ros2-kilted-docs",
+      "topic": "docs",
+      "title": "ROS 2 Kilted documentation",
+      "provider": "Open Robotics",
+      "url": "https://docs.ros.org/en/kilted/",
+      "access": "Free",
+      "note": "Kilted support ended on 30 Nov 2026. Keep this page for reading old workspaces, not for a new install."
+    },
+    {
+      "id": "ros2-tutorials",
+      "topic": "docs",
+      "title": "ROS 2 Jazzy tutorials",
+      "provider": "Open Robotics",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials.html",
+      "access": "Free",
+      "note": "Official tutorial index. Finish the beginner set before a Nav2 or MoveIt demo."
+    },
+    {
+      "id": "nav2-docs",
+      "topic": "docs",
+      "title": "Nav2 documentation",
+      "provider": "Open Navigation",
+      "url": "https://docs.nav2.org/",
+      "access": "Free",
+      "note": "Navigation stack docs. Read the costmap and behavior-tree pages beside the Nav2 catalog record."
+    },
+    {
+      "id": "moveit-docs",
+      "topic": "docs",
+      "title": "MoveIt 2 documentation",
+      "provider": "PickNik",
+      "url": "https://moveit.picknik.ai/",
+      "access": "Free",
+      "note": "Arm motion planning docs. Check the MoveIt 2 catalog record for license and ROS notes."
+    },
+    {
+      "id": "ros2-control-docs",
+      "topic": "docs",
+      "title": "ros2_control documentation",
+      "provider": "ros-controls",
+      "url": "https://control.ros.org/",
+      "access": "Free",
+      "note": "Hardware interfaces and controllers. Pair this with the URDF guide before you command a real joint."
+    },
+    {
+      "id": "gazebo-docs",
+      "topic": "docs",
+      "title": "Gazebo documentation",
+      "provider": "Open Robotics",
+      "url": "https://gazebosim.org/docs/",
+      "access": "Free",
+      "note": "Current Gazebo docs. Gazebo Classic 11 ended on 29 Jan 2025; do not start a new project on Classic."
+    },
+    {
+      "id": "px4-docs",
+      "topic": "docs",
+      "title": "PX4 user and developer guide",
+      "provider": "Dronecode",
+      "url": "https://docs.px4.io/main/en/",
+      "access": "Free",
+      "note": "Flight-stack docs. Frame conventions matter: read the PX4 path before an offboard ROS 2 command."
+    },
+    {
+      "id": "microros",
+      "topic": "docs",
+      "title": "micro-ROS",
+      "provider": "micro-ROS",
+      "url": "https://micro.ros.org/",
+      "access": "Free",
+      "note": "ROS 2 on microcontrollers. Use it when the robot computer is not a full Linux board."
+    },
+    {
+      "id": "mavlink",
+      "topic": "docs",
+      "title": "MAVLink developer guide",
+      "provider": "MAVLink",
+      "url": "https://mavlink.io/en/",
+      "access": "Free",
+      "note": "Message set used by PX4 and ArduPilot links. Keep it beside the aerial and underwater stacks."
+    },
+    {
+      "id": "ardusub-docs",
+      "topic": "docs",
+      "title": "ArduSub developer guides",
+      "provider": "Blue Robotics",
+      "url": "https://www.ardusub.com/",
+      "access": "Free",
+      "note": "Underwater vehicle docs already recorded on the Water domain."
+    },
+    {
+      "id": "rep-103",
+      "topic": "docs",
+      "title": "REP-103 Standard units and coordinate conventions",
+      "provider": "ROS",
+      "url": "https://www.ros.org/reps/rep-0103.html",
+      "access": "Free",
+      "note": "SI units and the ROS body-frame convention. Read this before you trust a pose from another stack."
+    },
+    {
+      "id": "rep-105",
+      "topic": "docs",
+      "title": "REP-105 Coordinate frames for mobile platforms",
+      "provider": "ROS",
+      "url": "https://www.ros.org/reps/rep-0105.html",
+      "access": "Free",
+      "note": "map, odom, and base_link. Most navigation bugs on this site start with a broken frame tree."
+    },
+    {
+      "id": "tf2-tutorial",
+      "topic": "docs",
+      "title": "tf2 tutorials",
+      "provider": "Open Robotics",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Tf2-Main.html",
+      "access": "Free",
+      "note": "How ROS 2 stores and looks up transforms. Use the workbench TF tree tool after these pages."
+    },
+    {
+      "id": "ros-index",
+      "topic": "docs",
+      "title": "ROS Index",
+      "provider": "Open Robotics",
+      "url": "https://index.ros.org/",
+      "access": "Free",
+      "note": "Package index for ROS and ROS 2. Check the distro filter before you install a package from an old tutorial."
+    },
+    {
+      "id": "turtlebot4-manual",
+      "topic": "projects",
+      "title": "TurtleBot 4 user manual",
+      "provider": "TurtleBot",
+      "url": "https://turtlebot.github.io/turtlebot4-user-manual/",
+      "access": "Free",
+      "note": "Documented starter platform. Reproduce one simulated or recorded demo before you add more stacks."
+    },
+    {
+      "id": "nasa-rover",
+      "topic": "projects",
+      "title": "NASA JPL Open Source Rover",
+      "provider": "NASA JPL",
+      "url": "https://github.com/nasa-jpl/open-source-rover",
+      "access": "Free",
+      "note": "Open rover build already in the beginner starter kit. Read the repository docs for the current hardware bill."
+    },
+    {
+      "id": "pythonrobotics",
+      "topic": "projects",
+      "title": "PythonRobotics",
+      "provider": "Atsushi Sakai",
+      "url": "https://github.com/AtsushiSakai/PythonRobotics",
+      "access": "Free",
+      "note": "Readable Python implementations of localization, planning, and control. Good after the math pages, before a full ROS stack."
+    },
+    {
+      "id": "roboracer",
+      "topic": "projects",
+      "title": "RoboRacer",
+      "provider": "RoboRacer",
+      "url": "https://roboracer.ai/",
+      "access": "Course page",
+      "note": "The former F1TENTH site now resolves here. Use it as an autonomous-racing teaching project and check the current course terms on the destination page."
+    },
+    {
+      "id": "lerobot",
+      "topic": "projects",
+      "title": "LeRobot",
+      "provider": "Hugging Face",
+      "url": "https://github.com/huggingface/lerobot",
+      "access": "Free",
+      "note": "Open robot-learning codebase. Start it after a simulator and a recorded dataset workflow, not as the first ROS install."
+    },
+    {
+      "id": "barfoot-ser",
+      "topic": "books",
+      "title": "State Estimation for Robotics",
+      "provider": "Timothy D. Barfoot",
+      "url": "https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser17.pdf",
+      "access": "Open text",
+      "note": "Open PDF already recorded on the Ground domain. Lie-group estimation used in production SLAM."
+    },
+    {
+      "id": "probabilistic-robotics",
+      "topic": "books",
+      "title": "Probabilistic Robotics",
+      "provider": "MIT Press",
+      "url": "https://mitpress.mit.edu/9780262201629/probabilistic-robotics/",
+      "access": "Publisher",
+      "note": "Thrun, Burgard, and Fox. Bayes filters, particle filters, and GraphSLAM. The publisher page blocked an automated check on 25 Dec 2026; confirm access on the destination site."
+    },
+    {
+      "id": "siegwart-amr",
+      "topic": "books",
+      "title": "Introduction to Autonomous Mobile Robots",
+      "provider": "MIT Press",
+      "url": "https://mitpress.mit.edu/9780262015356/introduction-to-autonomous-mobile-robots/",
+      "access": "Publisher",
+      "note": "Siegwart, Nourbakhsh, and Scaramuzza. The publisher page blocked an automated check on 25 Dec 2026; confirm access on the destination site."
+    },
+    {
+      "id": "small-uav-book",
+      "topic": "books",
+      "title": "Small Unmanned Aircraft: Theory and Practice",
+      "provider": "Princeton University Press",
+      "url": "https://press.princeton.edu/books/hardcover/9780691149219/small-unmanned-aircraft",
+      "access": "Publisher",
+      "note": "Air-domain textbook already recorded on this site. The publisher page blocked an automated check on 25 Dec 2026; confirm access on the destination site."
+    },
+    {
+      "id": "mithi-coursework",
+      "topic": "directories",
+      "title": "Robotics coursework list",
+      "provider": "mithi",
+      "url": "https://github.com/mithi/robotics-coursework",
+      "access": "Free",
+      "note": "Large public list of courses, books, and hands-on links. This wiki does not re-check every outbound item on that list."
+    },
+    {
+      "id": "get-into-robotics",
+      "topic": "directories",
+      "title": "Get Into Robotics",
+      "provider": "Akshet Patel",
+      "url": "https://getintorobotics.com/",
+      "access": "Free",
+      "note": "Curated learning library with a start path: one course, one simulator, one open-source demo, then ROS 2."
+    },
+    {
+      "id": "mike-getting-started",
+      "topic": "directories",
+      "title": "Getting started as a robotics software engineer",
+      "provider": "Mike Likes Robots",
+      "url": "https://mikelikesrobots.github.io/blog/getting-started-robot-sw-eng/",
+      "access": "Free",
+      "note": "Beginner essay: learn to program, use Git and Linux, then ROS and simulation. Hardware comes after that."
+    },
+    {
+      "id": "the-construct",
+      "topic": "training",
+      "title": "The Construct",
+      "provider": "The Construct",
+      "url": "https://www.theconstruct.ai/",
+      "access": "Paid",
+      "note": "Paid robotics courses and browser labs. Useful if you want a hosted ROS environment. This site does not resell or verify those courses."
+    },
+    {
+      "id": "learn-robotics-ai",
+      "topic": "training",
+      "title": "Learn Robotics & AI",
+      "provider": "Learn Robotics & AI",
+      "url": "https://www.learnroboticsandai.com/",
+      "access": "Paid",
+      "note": "Paid program covering Linux, Git, Docker, Python, C++, math, ROS 2, and project niches. Check the destination page for current enrolment terms."
+    }
+  ]
+}

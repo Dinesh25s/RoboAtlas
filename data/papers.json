@@ -1,0 +1,335 @@
+{
+  "checked": "2026-12-25",
+  "note": "Public metadata only. Paper abstracts and repository source are not copied. Catalog GitHub records keep the star counts and activity labels already stored on 25 Dec 2026. A paper is kept only when its arXiv URL answered successfully on the check date.",
+  "papers": [
+    {
+      "id": "2612.41454v1",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Ying Wu",
+        "Boxuan Dong",
+        "Heshuai Li",
+        "Xuanchen Liu"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41448v1",
+      "title": "Motion World Models for Robot Control",
+      "url": "https://arxiv.org/abs/2612.41448v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Xiang Li",
+        "Yichi Zhang",
+        "Kanchana Ranasinghe",
+        "Ryan Burgert"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41439v1",
+      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+      "url": "https://arxiv.org/abs/2612.41439v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Jonguk Cheon",
+        "Jeonghwa Heo",
+        "Seokjin Park",
+        "Yeonsoo Park"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41437v1",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.41437v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Zhexuan Xu",
+        "Yuchen Yan",
+        "Zuojun Li",
+        "Ke Cheng"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41434v1",
+      "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+      "url": "https://arxiv.org/abs/2612.41434v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Sooyoung Kim",
+        "Nicolas Dickenmann",
+        "Sai Haneesh Allu",
+        "Daniel Wu"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41331v1",
+      "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.41331v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Yuanshuai Li",
+        "Yuping Yan",
+        "Yunqi Zhao",
+        "Jiaqi Cheng"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41306v1",
+      "title": "A two-finger harvesting end-effector with belt-driven active surfaces for in-hand reorientation and continuous transfer of fruit: design analysis and laboratory proof of concept",
+      "url": "https://arxiv.org/abs/2612.41306v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Ashan M. Kariyapperuma",
+        "Hussein Gharakhani",
+        "Sree Kalyan Patiballa",
+        "Dong Chen"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41247v1",
+      "title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
+      "url": "https://arxiv.org/abs/2612.41247v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Wenxuan Ma",
+        "Jens Bei\u00dfwenger",
+        "Anna Manasyan",
+        "Georg Martius"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41243v1",
+      "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
+      "url": "https://arxiv.org/abs/2612.41243v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Minghua Liu",
+        "Bingqing Zhao",
+        "Han Yu",
+        "Yuchen Huang"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41209v1",
+      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+      "url": "https://arxiv.org/abs/2612.41209v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Haoyin Fan",
+        "Yifan Zhang",
+        "Xu Yang",
+        "Zilong Huang"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41192v1",
+      "title": "One-shot contact-rich manipulation via keypoint-anchored retargeting",
+      "url": "https://arxiv.org/abs/2612.41192v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Xinjian Deng",
+        "Jianhua Liu",
+        "Haozhe Wang",
+        "Huishi Huang"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41181v1",
+      "title": "When Should Robot-Use Agents Forget?",
+      "url": "https://arxiv.org/abs/2612.41181v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Yi Zhang",
+        "Linseng Zhang",
+        "Xiqiao Xiong",
+        "Xiang Fan"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41132v1",
+      "title": "COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback",
+      "url": "https://arxiv.org/abs/2612.41132v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Xing Liu",
+        "Jun Wan",
+        "Haochen Liu",
+        "Zhenyu Zou"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41128v1",
+      "title": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
+      "url": "https://arxiv.org/abs/2612.41128v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Yifan Chang",
+        "Jiangnan Shao",
+        "Xiaofeng Wang",
+        "Guosheng Zhao"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41122v1",
+      "title": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model",
+      "url": "https://arxiv.org/abs/2612.41122v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Junxiang Pang",
+        "Lipu Zhou"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41073v1",
+      "title": "AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping",
+      "url": "https://arxiv.org/abs/2612.41073v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Lipu Zhou",
+        "Yaoyun Kang",
+        "Shengkai Sun",
+        "Junxiang Pang"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41052v1",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "url": "https://arxiv.org/abs/2612.41052v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Lngel Kyo"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.41035v1",
+      "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.41035v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Hankyeol Kim",
+        "Jinwoo Park",
+        "Woojun Lee",
+        "Jaeik Park"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.40976v1",
+      "title": "$\u03b7_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
+      "url": "https://arxiv.org/abs/2612.40976v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Yifei Zhang",
+        "Zezheng Huai",
+        "Jinhao Wu",
+        "Yitong Chen"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.40964v1",
+      "title": "MoRA-World: A World Robots Can Practice In",
+      "url": "https://arxiv.org/abs/2612.40964v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Ye Fang",
+        "Shuai Yang",
+        "Xin Ma",
+        "Yixuan Li"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.40954v1",
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "url": "https://arxiv.org/abs/2612.40954v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Yichong Zhang",
+        "Jiayi Qian",
+        "Yanxiang Zhu",
+        "Zizhuo Wang"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.40948v1",
+      "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.40948v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Wenzhi He",
+        "Yang Li"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.40879v1",
+      "title": "Applications of world models in autonomous driving",
+      "url": "https://arxiv.org/abs/2612.40879v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Zhengxian Chen",
+        "Pengyi Xiao",
+        "Boqi Li",
+        "Jiwei Yang"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.40852v1",
+      "title": "Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition",
+      "url": "https://arxiv.org/abs/2612.40852v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Wenzhuo Liu",
+        "Yifan Duan",
+        "Qiannan Guo",
+        "Yunsheng Du"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    }
+  ]
+}

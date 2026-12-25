@@ -1,0 +1,37 @@
+name: Add a resource
+description: Propose a robotics stack, book, course, paper, or tool.
+title: "Add: "
+labels: ["catalog"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Title
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Public URL
+    validations:
+      required: true
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Domain
+      options:
+        - ground
+        - air
+        - water
+        - space
+        - humanoids
+        - core-stack
+        - library
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Short technical summary
+    validations:
+      required: true

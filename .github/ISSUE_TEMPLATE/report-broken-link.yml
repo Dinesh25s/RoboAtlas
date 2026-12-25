@@ -1,0 +1,23 @@
+name: Report a broken or stale record
+description: Flag a dead link, archived repository, or wrong license.
+title: "Stale: "
+labels: ["catalog"]
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Record id or title
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Current URL
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+    validations:
+      required: true

@@ -1,0 +1,266 @@
+[
+  {
+    "slug": "ground",
+    "name": "Ground Robotics",
+    "tagline": "Wheeled mobile robots, warehouse AMRs, off-road UGVs, and autonomous vehicles.",
+    "books": [
+      {
+        "title": "Probabilistic Robotics",
+        "authors": "Sebastian Thrun, Wolfram Burgard, Dieter Fox",
+        "accessType": "Publisher Edition",
+        "audience": "both",
+        "url": "https://mitpress.mit.edu/9780262201629/probabilistic-robotics/",
+        "note": "Foundational Bayes filter, EKF, particle filter (AMCL), and GraphSLAM mathematical reference."
+      },
+      {
+        "title": "State Estimation for Robotics",
+        "authors": "Timothy D. Barfoot",
+        "accessType": "Open PDF / Companion",
+        "audience": "production_ref",
+        "url": "https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser17.pdf",
+        "note": "Modern Lie-group SO(3)/SE(3) batch estimation and sliding-window filter formulations used in production SLAM."
+      },
+      {
+        "title": "Introduction to Autonomous Mobile Robots",
+        "authors": "Roland Siegwart, Illah R. Nourbakhsh, Davide Scaramuzza",
+        "accessType": "Publisher Edition",
+        "audience": "learning_path",
+        "url": "https://mitpress.mit.edu/9780262015356/introduction-to-autonomous-mobile-robots/",
+        "note": "Accessible introduction to wheel kinematics, sensors, localization, and cognitive navigation."
+      }
+    ],
+    "courses": [
+      {
+        "title": "CSC477 \u2014 Introduction to Mobile Robotics (Fall 2026)",
+        "institution": "University of Toronto",
+        "instructor": "Prof. Florian Shkurti",
+        "audience": "learning_path",
+        "url": "https://csc477.github.io/2026F_website/",
+        "note": "Current 2026 syllabus covering wheel kinematics, EKF localization, occupancy mapping, and path planning."
+      },
+      {
+        "title": "Robot Mapping & Photogrammetry Lectures",
+        "institution": "University of Bonn",
+        "instructor": "Prof. Cyrill Stachniss",
+        "audience": "both",
+        "url": "https://www.ipb.uni-bonn.de/teaching/",
+        "note": "Gold-standard video lectures on EKF SLAM, FastSLAM, Least-Squares Graph SLAM, and ICP scan registration."
+      },
+      {
+        "title": "Autonomous Mobile Robots",
+        "institution": "ETH Zurich ASL",
+        "instructor": "Prof. Roland Siegwart & Margarita Chli",
+        "audience": "learning_path",
+        "url": "https://asl.ethz.ch/education/lectures/autonomous_mobile_robots.html",
+        "note": "Classic university curriculum aligning theory with hardware lab assignments."
+      }
+    ]
+  },
+  {
+    "slug": "air",
+    "name": "Aerial Robotics",
+    "tagline": "Multirotors, fixed-wing aircraft, autonomous VTOLs, and GPS-denied swarms.",
+    "books": [
+      {
+        "title": "Small Unmanned Aircraft: Theory and Practice",
+        "authors": "Randal W. Beard & Timothy W. McLain",
+        "accessType": "Open PDF / Companion",
+        "audience": "both",
+        "url": "https://press.princeton.edu/books/hardcover/9780691149219/small-unmanned-aircraft",
+        "companionUrl": "https://github.com/randybeard/uavbook",
+        "companionLabel": "GitHub uavbook Code",
+        "note": "The definitive textbook on fixed-wing dynamics, Dubins paths, vector-field following, and EKF guidance."
+      },
+      {
+        "title": "Introduction to Multicopter Design and Control",
+        "authors": "Quan Quan",
+        "accessType": "Open PDF / Companion",
+        "audience": "learning_path",
+        "companionUrl": "https://github.com/RFlySim/RflySim",
+        "companionLabel": "RFlySim Companion Tools",
+        "note": "Practical propulsion selection, cascade PID control, and PX4/Simulink modeling for multirotors."
+      }
+    ],
+    "courses": [
+      {
+        "title": "Visual Navigation for Autonomous Vehicles (VNAV)",
+        "institution": "MIT Spark Lab",
+        "instructor": "Prof. Luca Carlone",
+        "audience": "production_ref",
+        "url": "https://vnav.mit.edu/",
+        "note": "Rigorous visual-inertial odometry, trajectory optimization, and onboard drone state estimation course."
+      },
+      {
+        "title": "ROS-Aerial Working Group Education Landscape",
+        "institution": "ROS-Aerial Community",
+        "instructor": "Kimberly McGuire & contributors",
+        "audience": "learning_path",
+        "url": "https://github.com/ROS-Aerial/aerial_robotic_landscape",
+        "note": "Curated open map comparing PX4, ArduPilot, Crazyflie, simulation bridges, and aerial hardware."
+      },
+      {
+        "title": "PX4 Autopilot Official Development & Offboard Docs",
+        "institution": "Dronecode Foundation",
+        "instructor": "PX4 Maintainers",
+        "audience": "both",
+        "url": "https://docs.px4.io/main/en/",
+        "note": "Up-to-date uXRCE-DDS ROS 2 architecture, EKF2 tuning, and safety fail-safe parameters."
+      }
+    ]
+  },
+  {
+    "slug": "water",
+    "name": "Water & Subsea Robotics",
+    "tagline": "Remotely operated vehicles, untethered AUVs, surface vessels, and marine acoustics.",
+    "books": [
+      {
+        "title": "Handbook of Marine Craft Hydrodynamics and Motion Control",
+        "authors": "Thor I. Fossen",
+        "accessType": "Open PDF / Companion",
+        "audience": "production_ref",
+        "companionUrl": "https://github.com/cybergalactic/MSS",
+        "companionLabel": "GitHub Fossen MSS Library",
+        "note": "The global reference for 6-DOF marine equations of motion, wave disturbances, and thruster allocation."
+      },
+      {
+        "title": "Underwater Robots (Springer Tracts in Advanced Robotics)",
+        "authors": "Gianluca Antonelli",
+        "accessType": "Publisher Edition",
+        "audience": "both",
+        "note": "Detailed mathematical treatment of fault-tolerant thruster allocation, manipulator-vehicle coupling, and subsea docking."
+      }
+    ],
+    "courses": [
+      {
+        "title": "MIT 2.680 \u2014 Marine Autonomy, Sensing & Communications",
+        "institution": "MIT Department of Mechanical Engineering (PavLab)",
+        "instructor": "Dr. Michael R. Benjamin & Prof. Henrik Schmidt",
+        "audience": "both",
+        "url": "https://oceanai.mit.edu/2.680/syllabus/",
+        "note": "Premier university course on MOOS-IvP autonomy behaviors, acoustic communications, and multi-USV/UUV COLREGS missions."
+      },
+      {
+        "title": "MOOS-IvP Open Autonomy Documentation & Helm Guide",
+        "institution": "MIT Marine Autonomy Lab",
+        "instructor": "Michael Benjamin et al.",
+        "audience": "production_ref",
+        "url": "https://oceanai.mit.edu/moos-ivp/pmwiki/pmwiki.php",
+        "note": "Standard non-ROS behavior-based backseat autonomy architecture used on naval and research AUVs."
+      },
+      {
+        "title": "ArduSub & Blue Robotics Developer Guides",
+        "institution": "Blue Robotics",
+        "instructor": "BlueOS / ArduSub Maintainers",
+        "audience": "learning_path",
+        "url": "https://www.ardusub.com/",
+        "note": "Hands-on setup from dry-bench ESC testing through BlueOS extensions and tether network configuration."
+      }
+    ]
+  },
+  {
+    "slug": "space",
+    "name": "Space & Planetary Robotics",
+    "tagline": "Flight-qualified spacecraft buses, planetary rovers, ISS free-flyers, and Space ROS.",
+    "books": [
+      {
+        "title": "NASA Core Flight System (cFS) & F Prime Architecture Manuals",
+        "authors": "NASA Goddard Space Flight Center & Jet Propulsion Laboratory",
+        "accessType": "Free Open Text",
+        "audience": "both",
+        "url": "https://fprime.jpl.nasa.gov/",
+        "companionUrl": "https://github.com/nasa/cFS/blob/main/README.md",
+        "companionLabel": "NASA cFS Documentation",
+        "note": "Official flight-proven software architecture guides covering OSAL, component code generation, and fault management."
+      },
+      {
+        "title": "Space Robotics (Chapter 55 \u2014 Springer Handbook of Robotics)",
+        "authors": "Kazuya Yoshida, Brian Wilcox, Gerd Hirzinger, Roberto Lampariello",
+        "accessType": "Publisher Edition",
+        "audience": "production_ref",
+        "note": "Foundational reference on orbital free-flyers, continuum capture dynamics, and planetary mobility mechanisms."
+      }
+    ],
+    "courses": [
+      {
+        "title": "Stanford AA274A \u2014 Principles of Robot Autonomy I",
+        "institution": "Stanford University Autonomous Systems Lab",
+        "instructor": "Prof. Marco Pavone",
+        "audience": "both",
+        "url": "https://web.stanford.edu/class/aa274a/",
+        "note": "Covers aerospace autonomy pipelines from kinematics and EKF state estimation to probabilistic planning and vision."
+      },
+      {
+        "title": "MIT 16.410 \u2014 Principles of Autonomy and Decision Making",
+        "institution": "MIT OpenCourseWare",
+        "instructor": "Prof. Brian Williams",
+        "audience": "learning_path",
+        "url": "https://ocw.mit.edu/courses/16-410-principles-of-autonomy-and-decision-making-fall-2010/",
+        "note": "Classic spacecraft model-based reasoning, temporal planning, and fault-diagnostic executives."
+      },
+      {
+        "title": "Space ROS Curated Ecosystem & Awesome Space Robotics",
+        "institution": "Open Robotics / Blue Origin / Andrej Orsula",
+        "instructor": "Space ROS Maintainers",
+        "audience": "both",
+        "url": "https://space.ros.org/",
+        "note": "Traceable ROS 2 Jazzy space qualification builds alongside Space ROS & regolith simulation repos."
+      }
+    ]
+  },
+  {
+    "slug": "humanoids",
+    "name": "Humanoids & Legged Robotics",
+    "tagline": "Bipedal locomotion, whole-body MPC, GPU sim-to-real RL, and generalist dexterous manipulation.",
+    "books": [
+      {
+        "title": "Underactuated Robotics: Algorithms for Walking, Running, Swimming, Flying, and Manipulation",
+        "authors": "Russ Tedrake (MIT CSAIL)",
+        "accessType": "Free Open Text",
+        "audience": "both",
+        "url": "https://underactuated.csail.mit.edu/",
+        "note": "Open web textbook with executable notebooks covering SLIP walkers, LQR, trajectory optimization, and RL."
+      },
+      {
+        "title": "Robotic Manipulation: Perception, Planning, and Control",
+        "authors": "Russ Tedrake (MIT CSAIL)",
+        "accessType": "Free Open Text",
+        "audience": "learning_path",
+        "url": "https://manipulation.csail.mit.edu/",
+        "note": "Open companion text bridging 3D pose estimation, force control, and diffusion/VLA imitation learning."
+      },
+      {
+        "title": "Rigid Body Dynamics Algorithms",
+        "authors": "Roy Featherstone",
+        "accessType": "Publisher Edition",
+        "audience": "production_ref",
+        "note": "The mathematical bible for Featherstone ABA/RNEA spatial vector algebra powering Pinocchio and MuJoCo."
+      }
+    ],
+    "courses": [
+      {
+        "title": "Stanford CS223A \u2014 Introduction to Robotics",
+        "institution": "Stanford University",
+        "instructor": "Prof. Oussama Khatib",
+        "audience": "learning_path",
+        "url": "https://web.stanford.edu/class/cs223a/",
+        "note": "Canonical whole-body operational space formulation, dynamics, and multi-DOF manipulator kinematics."
+      },
+      {
+        "title": "SKKU IsaacLab Hands-On RL Tutorial",
+        "institution": "Lab of AI & Robotics (GitHub Open Curriculum)",
+        "instructor": "Open Contributors",
+        "audience": "both",
+        "url": "https://github.com/Lab-of-AI-and-Robotics/IsaacLab-Tutorial",
+        "note": "Step-by-step GPU vectorized locomotion and policy training workflow using current Isaac Lab APIs."
+      },
+      {
+        "title": "MIT Underactuated Robotics Video Lectures",
+        "institution": "MIT CSAIL",
+        "instructor": "Prof. Russ Tedrake",
+        "audience": "both",
+        "url": "https://underactuated.csail.mit.edu/",
+        "note": "Full recorded lecture series matched chapter-for-chapter with the open textbook."
+      }
+    ]
+  }
+]
