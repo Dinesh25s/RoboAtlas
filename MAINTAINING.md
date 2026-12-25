@@ -1,6 +1,6 @@
 # Maintaining RoboAtlas
 
-This repository is the maintained RoboAtlas list. Sarisa Sai Dinesh maintains it. SARISA Robotics stays in its own repository.
+This repository is the maintained RoboAtlas list. Contributors are Sai Dinesh Sarisa ([Dinesh25s](https://github.com/Dinesh25s)) and SARISA Robotics ([sarisarobotics](https://github.com/sarisarobotics)). SARISA Robotics stays in its own repository.
 
 The README is generated. The data files are the source of truth.
 

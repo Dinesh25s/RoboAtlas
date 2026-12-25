@@ -2,7 +2,12 @@
 
 All robotics in one place.
 
-RoboAtlas is a maintained robotics list: stacks, books, courses, tools, and recent papers. It is kept as a separate repository and maintained by Sarisa Sai Dinesh.
+RoboAtlas is a maintained robotics list: stacks, books, courses, tools, and recent papers. It is kept as a separate repository.
+
+Contributors:
+
+- [Sai Dinesh Sarisa](https://github.com/Dinesh25s)
+- [SARISA Robotics](https://github.com/sarisarobotics)
 
 SARISA Robotics is a different repository: [sarisarobotics/sarisarobotics](https://github.com/sarisarobotics/sarisarobotics).
 
@@ -19,6 +24,7 @@ The README is generated from `data/`. Edit the data files, then run `npm run gen
 - [Books and courses](#books-and-courses)
 - [Library](#library)
 - [Recent papers](#recent-papers)
+- [Contributors](#contributors)
 - [Contribute](#contribute)
 - [Maintain](#maintain)
 - [Support](#support)
@@ -311,6 +317,11 @@ Checked 2026-12-25. Titles and links come from the public arXiv `cs.RO` feed. Ab
 - [SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948v1) - Wenzhi He, Yang Li. 2026-12-24.
 - [Applications of world models in autonomous driving](https://arxiv.org/abs/2612.40879v1) - Zhengxian Chen, Pengyi Xiao, Boqi Li, Jiwei Yang. 2026-12-24.
 - [Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition](https://arxiv.org/abs/2612.40852v1) - Wenzhuo Liu, Yifan Duan, Qiannan Guo, Yunsheng Du. 2026-12-24.
+
+## Contributors
+
+- [Sai Dinesh Sarisa](https://github.com/Dinesh25s) maintains this list.
+- [SARISA Robotics](https://github.com/sarisarobotics) is a contributor. Its own repository stays separate: [sarisarobotics/sarisarobotics](https://github.com/sarisarobotics/sarisarobotics).
 
 ## Contribute
 

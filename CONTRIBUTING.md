@@ -1,6 +1,6 @@
 # Contributing to RoboAtlas
 
-RoboAtlas is a maintained robotics list in its own repository. Sarisa Sai Dinesh maintains it. SARISA Robotics is a separate repository and is not this catalog.
+RoboAtlas is a maintained robotics list in its own repository. Contributors are [Sai Dinesh Sarisa](https://github.com/Dinesh25s) and [SARISA Robotics](https://github.com/sarisarobotics). SARISA Robotics is a separate repository and is not this catalog.
 
 ## What belongs here
 

@@ -32,7 +32,12 @@ const lines = [
   "",
   "All robotics in one place.",
   "",
-  "RoboAtlas is a maintained robotics list: stacks, books, courses, tools, and recent papers. It is kept as a separate repository and maintained by Sarisa Sai Dinesh.",
+  "RoboAtlas is a maintained robotics list: stacks, books, courses, tools, and recent papers. It is kept as a separate repository.",
+  "",
+  "Contributors:",
+  "",
+  "- [Sai Dinesh Sarisa](https://github.com/Dinesh25s)",
+  "- [SARISA Robotics](https://github.com/sarisarobotics)",
   "",
   "SARISA Robotics is a different repository: [sarisarobotics/sarisarobotics](https://github.com/sarisarobotics/sarisarobotics).",
   "",
@@ -49,6 +54,7 @@ const lines = [
   "- [Books and courses](#books-and-courses)",
   "- [Library](#library)",
   "- [Recent papers](#recent-papers)",
+  "- [Contributors](#contributors)",
   "- [Contribute](#contribute)",
   "- [Maintain](#maintain)",
   "- [Support](#support)",
@@ -98,6 +104,11 @@ for (const paper of papers.papers) {
 }
 
 lines.push(
+  "",
+  "## Contributors",
+  "",
+  "- [Sai Dinesh Sarisa](https://github.com/Dinesh25s) maintains this list.",
+  "- [SARISA Robotics](https://github.com/sarisarobotics) is a contributor. Its own repository stays separate: [sarisarobotics/sarisarobotics](https://github.com/sarisarobotics/sarisarobotics).",
   "",
   "## Contribute",
   "",
