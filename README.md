@@ -17,6 +17,8 @@ Star counts, licenses, and activity labels are the values recorded on 25 Dec 202
 - [Library](#library)
 - [Recent papers](#recent-papers)
 - [Contribute](#contribute)
+- [Maintain](#maintain)
+- [Support](#support)
 - [License](#license)
 
 ## Domain stacks
@@ -310,6 +312,14 @@ Checked 2026-12-25. Titles and links come from the public arXiv `cs.RO` feed.
 ## Contribute
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md). Add or correct a record in `data/`, run `npm run validate` and `npm run generate`, then open a pull request with the source URL for each changed fact.
+
+## Maintain
+
+Read [MAINTAINING.md](MAINTAINING.md). `npm run validate` checks the records. `npm run check-links` probes the public URLs. Quiet or archived projects stay marked.
+
+## Support
+
+RoboAtlas stays free. Buy Me a Coffee is the support path for this catalog. The coffee link is published only after the maintainer username is confirmed.
 
 ## License
 

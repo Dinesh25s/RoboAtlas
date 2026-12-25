@@ -1,9 +1,28 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { access, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const siteRoot = resolve(process.env.ROBOATLAS_SITE || resolve(dirname(fileURLToPath(import.meta.url)), "../../tmp-bd442dca5b6b72df"));
-const dataDir = resolve(dirname(fileURLToPath(import.meta.url)), "../data");
+const here = dirname(fileURLToPath(import.meta.url));
+const catalogRoot = resolve(here, "..");
+
+async function exists(path) {
+  try {
+    await access(path);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+async function resolveSiteRoot() {
+  if (process.env.ROBOATLAS_SITE) return resolve(process.env.ROBOATLAS_SITE);
+  const parent = resolve(catalogRoot, "..");
+  if (await exists(resolve(parent, "src/data/resources.json"))) return parent;
+  return resolve(catalogRoot, "../tmp-bd442dca5b6b72df");
+}
+
+const siteRoot = await resolveSiteRoot();
+const dataDir = resolve(catalogRoot, "data");
 
 const resources = JSON.parse(await readFile(resolve(siteRoot, "src/data/resources.json"), "utf8"));
 const stacks = resources.map((resource) => ({
@@ -39,4 +58,4 @@ await writeFile(resolve(dataDir, "stacks.json"), `${JSON.stringify(stacks, null,
 await writeFile(resolve(dataDir, "domains.json"), `${JSON.stringify(domains, null, 2)}\n`);
 await writeFile(resolve(dataDir, "library.json"), `${JSON.stringify(library, null, 2)}\n`);
 await writeFile(resolve(dataDir, "papers.json"), `${JSON.stringify({ checked: feeds.checked, note: feeds.note, papers: feeds.papers }, null, 2)}\n`);
-console.log(`synced stacks=${stacks.length} domains=${domains.length} library=${library.items.length} papers=${feeds.papers.length}`);
+console.log(`synced from ${siteRoot} stacks=${stacks.length} domains=${domains.length} library=${library.items.length} papers=${feeds.papers.length}`);

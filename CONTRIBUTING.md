@@ -23,3 +23,9 @@ Do not add invented star counts, street prices, hardware trials, or copied book 
 
 - Scripts and schemas: MIT (`LICENSE`)
 - Curated catalog: CC BY-SA 4.0 (`LICENSE-CONTENT`)
+
+This split fits a maintained robotics list. The scripts can be reused. The catalog can be shared if RoboAtlas is credited and adaptations stay under the same license.
+
+## Support
+
+Buy Me a Coffee keeps the catalog free. The coffee link is added only after the maintainer username is confirmed.

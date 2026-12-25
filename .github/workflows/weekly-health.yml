@@ -14,3 +14,8 @@ jobs:
         with:
           node-version: 22
       - run: npm run validate
+      - run: npm run check-links
+      - uses: actions/upload-artifact@v4
+        with:
+          name: link-check
+          path: reports/link-check.json
