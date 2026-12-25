@@ -1,6 +1,8 @@
 # Maintaining RoboAtlas
 
-This repository is the maintained catalog. The README is generated. The data files are the source of truth.
+This repository is the maintained RoboAtlas list. Sarisa Sai Dinesh maintains it. SARISA Robotics stays in its own repository.
+
+The README is generated. The data files are the source of truth.
 
 ## Weekly check
 

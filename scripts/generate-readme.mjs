@@ -18,31 +18,33 @@ function link(title, url) {
   return url ? `[${title}](${url})` : title;
 }
 
+function bookUrl(book) {
+  return book.url || book.companionUrl || "";
+}
+
 function stackLine(stack) {
-  const bits = [
-    stack.license || "license not verified",
-    stack.level,
-    stack.status || "status not recorded",
-  ];
-  if (stack.stars != null) bits.push(`${stack.stars} stars recorded`);
-  return `- ${link(stack.title, stack.url)} — ${stack.summary} (${bits.join(" · ")})`;
+  const bits = [stack.license || "license not verified", stack.status || "status not recorded"];
+  return `- ${link(stack.title, stack.url)} - ${stack.summary} ${bits.join(". ")}.`;
 }
 
 const lines = [
   "# RoboAtlas",
   "",
-  "All robotics in one place. This repository is the maintained catalog behind the RoboAtlas wiki: stacks, domain books and courses, library records, and recent arXiv `cs.RO` papers.",
+  "All robotics in one place.",
+  "",
+  "RoboAtlas is a maintained robotics list: stacks, books, courses, tools, and recent papers. It is kept as a separate repository and maintained by Sarisa Sai Dinesh.",
+  "",
+  "SARISA Robotics is a different repository: [sarisarobotics/sarisarobotics](https://github.com/sarisarobotics/sarisarobotics).",
   "",
   "The README is generated from `data/`. Edit the data files, then run `npm run generate`.",
   "",
-  "- Code, schemas, and scripts: [MIT](LICENSE)",
-  "- Curated catalog and wiki text: [CC BY-SA 4.0](LICENSE-CONTENT)",
-  "",
-  "Star counts, licenses, and activity labels are the values recorded on 25 Dec 2026. A quiet or unverified record stays marked. Paper abstracts are not copied.",
-  "",
   "## Contents",
   "",
-  "- [Domain stacks](#domain-stacks)",
+  "- [Ground](#ground)",
+  "- [Air](#air)",
+  "- [Water](#water)",
+  "- [Space](#space)",
+  "- [Humanoids](#humanoids)",
   "- [Core stack](#core-stack)",
   "- [Books and courses](#books-and-courses)",
   "- [Library](#library)",
@@ -52,16 +54,16 @@ const lines = [
   "- [Support](#support)",
   "- [License](#license)",
   "",
-  "## Domain stacks",
-  "",
 ];
 
 for (const [slug, label] of DOMAIN_ORDER) {
   const rows = stacks.filter((stack) => stack.domain === slug);
-  lines.push(`### ${label}`, "");
+  lines.push(`## ${label}`, "");
   if (slug !== "core-stack") {
     const domain = domains.find((item) => item.slug === slug);
     if (domain) lines.push(domain.tagline, "");
+  } else {
+    lines.push("Shared middleware, simulation, perception, and control used across domains.", "");
   }
   lines.push(...rows.map(stackLine), "");
 }
@@ -70,10 +72,10 @@ lines.push("## Books and courses", "");
 for (const domain of domains) {
   lines.push(`### ${domain.name}`, "");
   for (const book of domain.books) {
-    lines.push(`- Book: ${link(book.title, book.url)}${book.note ? ` — ${book.note}` : ""}`);
+    lines.push(`- ${link(book.title, bookUrl(book))} - ${book.note || "Book"}`);
   }
   for (const course of domain.courses) {
-    lines.push(`- Course: ${link(course.title, course.url)}${course.note ? ` — ${course.note}` : ""}`);
+    lines.push(`- ${link(course.title, course.url)} - ${course.note || "Course"}`);
   }
   lines.push("");
 }
@@ -84,15 +86,15 @@ for (const topic of library.topics) {
   if (!rows.length) continue;
   lines.push(`### ${topic.label}`, "");
   for (const item of rows) {
-    lines.push(`- ${link(item.title, item.url)} — ${item.provider}. ${item.access}. ${item.note}`);
+    lines.push(`- ${link(item.title, item.url)} - ${item.provider}. ${item.access}. ${item.note}`);
   }
   lines.push("");
 }
 
 lines.push("## Recent papers", "");
-lines.push(`Checked ${papers.checked}. Titles and links come from the public arXiv \`cs.RO\` feed.`, "");
+lines.push(`Checked ${papers.checked}. Titles and links come from the public arXiv \`cs.RO\` feed. Abstracts are not copied.`, "");
 for (const paper of papers.papers) {
-  lines.push(`- ${link(paper.title, paper.url)} — ${paper.authors.join(", ")} · ${paper.published}`);
+  lines.push(`- ${link(paper.title, paper.url)} - ${paper.authors.join(", ")}. ${paper.published}.`);
 }
 
 lines.push(
@@ -111,7 +113,10 @@ lines.push(
   "",
   "## License",
   "",
-  "Use MIT for the scripts and schemas. Use CC BY-SA 4.0 for the curated catalog: give credit to RoboAtlas, mark changes, and share adaptations under the same license.",
+  "- Scripts and schemas: [MIT](LICENSE)",
+  "- Curated catalog: [CC BY-SA 4.0](LICENSE-CONTENT)",
+  "",
+  "Share the catalog with credit to RoboAtlas, mark changes, and keep adaptations under the same license.",
   "",
 );
 
