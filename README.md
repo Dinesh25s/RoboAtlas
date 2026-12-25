@@ -4,15 +4,6 @@ All robotics in one place.
 
 RoboAtlas is a maintained robotics list: stacks, books, courses, tools, and recent papers. It is kept as a separate repository.
 
-Contributors:
-
-- [Sai Dinesh Sarisa](https://github.com/Dinesh25s)
-- [SARISA Robotics](https://github.com/sarisarobotics)
-
-SARISA Robotics is a different repository: [sarisarobotics/sarisarobotics](https://github.com/sarisarobotics/sarisarobotics).
-
-The README is generated from `data/`. Edit the data files, then run `npm run generate`.
-
 ## Contents
 
 - [Ground](#ground)
