@@ -9,7 +9,7 @@ const errors = [];
 const ids = new Set();
 const urls = new Set();
 
-if (stacks.length !== 98) errors.push(`expected 98 stacks, found ${stacks.length}`);
+if (stacks.length < 98) errors.push(`expected at least 98 stacks, found ${stacks.length}`);
 
 for (const stack of stacks) {
   for (const key of ["id", "title", "domain", "type", "level", "summary", "last_verified"]) {
@@ -25,6 +25,7 @@ for (const stack of stacks) {
 
 if (!Array.isArray(library.items) || library.items.length === 0) errors.push("library is empty");
 if (!Array.isArray(papers.papers) || papers.papers.length === 0) errors.push("papers are empty");
+if (!Array.isArray(papers.landmark)) errors.push("landmark papers missing");
 if (!Array.isArray(domains) || domains.length !== 5) errors.push("expected 5 domains");
 
 if (errors.length) {

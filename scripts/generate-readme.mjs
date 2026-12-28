@@ -88,6 +88,15 @@ for (const topic of library.topics) {
   lines.push("");
 }
 
+lines.push("## Landmark papers", "");
+if (!papers.landmark.length) {
+  lines.push("No landmark papers are recorded yet.", "");
+} else {
+  for (const paper of papers.landmark) {
+    lines.push(`- ${link(paper.title, paper.url)} - ${paper.authors.join(", ")}. ${paper.published}.`);
+  }
+  lines.push("");
+}
 lines.push("## Recent papers", "");
 lines.push(`Checked ${papers.checked}. Titles and links come from the public arXiv \`cs.RO\` feed. Abstracts are not copied.`, "");
 for (const paper of papers.papers) {

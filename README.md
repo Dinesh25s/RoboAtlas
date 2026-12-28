@@ -34,6 +34,12 @@ Wheeled mobile robots, warehouse AMRs, off-road UGVs, and autonomous vehicles.
 - [Spatio-Temporal Voxel Layer (STVL)](https://github.com/SteveMacenski/spatio_temporal_voxel_layer) - 3D OpenVDB voxel costmap plugin for ROS 2 Nav2 tracking overhanging obstacles and time-decaying depth/LiDAR detections. LGPL-2.1. active.
 - [robot_localization (EKF & UKF Sensor Fusion)](https://github.com/cra-ros-pkg/robot_localization) - Canonical ROS 2 Extended Kalman Filter (EKF) and Unscented Kalman Filter (UKF) state estimation suite for mobile robots. BSD-3-Clause. active.
 - [comma.ai openpilot (Autonomous Driving OS)](https://github.com/commaai/openpilot) - Production-deployed open robotics driving system delivering end-to-end neural path planning, lane-centering, and ACC across 300+ vehicle models. MIT. active.
+- [CARLA](https://github.com/carla-simulator/carla) - Open-source simulator for autonomous driving research. MIT. active.
+- [F1TENTH Gym](https://github.com/f1tenth/f1tenth_gym) - This is the repository of the F1TENTH Gym environment. MIT. active.
+- [TurtleBot3](https://github.com/ROBOTIS-GIT/turtlebot3) - ROS packages for Turtlebot3 Apache-2.0. active.
+- [MRPT](https://github.com/MRPT/mrpt) - :zap: The Mobile Robot Programming Toolkit (MRPT) BSD-3-Clause. active.
+- [Apollo](https://github.com/ApolloAuto/apollo) - An open autonomous driving platform Apache-2.0. active.
+- [Compass](https://github.com/OpenDriveLab/Compass) - [Navigation Series of Work] Open-world Vision Language Navigation, one of its kind, from Monocular Camera only. license not verified. active.
 
 ## Air
 
@@ -50,6 +56,12 @@ Multirotors, fixed-wing aircraft, autonomous VTOLs, and GPS-denied swarms.
 - [Fast-Planner (Aerial Kinodynamic Trajectory Planner)](https://github.com/HKUST-Aerial-Robotics/Fast-Planner) - HKUST Aerial Robotics Group real-time kinodynamic A* and B-spline trajectory optimizer for agile autonomous quadrotor flight in clutter. GPL-3.0. quiet.
 - [PX4 ROS 2 Bridge (px4_ros_com)](https://github.com/PX4/px4_ros_com) - Official PX4 uXRCE-DDS C++ and Python ROS 2 interface exposing VehicleOdometry, TrajectorySetpoint, and OffboardControlMode topics. BSD-3-Clause. maintained.
 - [CTU MRS Multi-Rotor UAV Autonomy System](https://github.com/ctu-mrs/mrs_uav_system) - Competition-winning academic aerial robotics stack (MBZIRC / DARPA SubT) providing MPC tracking, SE(3) control, and multi-UAV coordination. BSD-3-Clause. active.
+- [QGroundControl](https://github.com/mavlink/qgroundcontrol) - Cross-platform ground control station for drones (Android, iOS, Mac OS, Linux, Windows) Apache-2.0. active.
+- [ArduPilot Gazebo](https://github.com/ArduPilot/ardupilot_gazebo) - Plugins and models for vehicle simulation in Gazebo Sim with ArduPilot SITL controllers LGPL-3.0. active.
+- [pymavlink](https://github.com/ArduPilot/pymavlink) - python MAVLink interface and utilities license not verified. active.
+- [Betaflight](https://github.com/betaflight/betaflight) - Open Source Flight Controller Firmware GPL-3.0. active.
+- [Flightmare](https://github.com/uzh-rpg/flightmare) - An Open Flexible Quadrotor Simulator license not verified. quiet.
+- [DroneLab](https://github.com/lucialuka/DroneLab) - Open source 3D physics real world simulation and online Reinforcement Learning (RL) platform for training autonomous drone with low latency local AI systems that suit your specific deployment environment. license not verified. active.
 
 ## Water
 
@@ -59,6 +71,13 @@ Remotely operated vehicles, untethered AUVs, surface vessels, and marine acousti
 - [Orca4 (BlueROV2 ROS 2 AUV Stack)](https://github.com/clydemcqueen/orca4) - ROS 2 Humble AUV navigation and control stack for BlueROV2 combining ArduSub, MAVROS, 3D Nav2 plugins, and Gazebo Harmonic. MIT. maintained.
 - [Project DAVE Underwater Simulator](https://github.com/Field-Robotics-Lab/dave) - Open-source underwater Gazebo simulation environment featuring DVL, multibeam sonar, USBL, and seafloor worlds for maritime vehicles. Apache-2.0. quiet.
 - [Blue Robotics Ping-Viewer](https://github.com/bluerobotics/ping-viewer) - Cross-platform open-source GUI and telemetry logger for Blue Robotics Ping1D echosounders and Ping360 scanning sonars. GPL-3.0. maintained.
+- [Stonefish](https://github.com/patrykcieslak/stonefish) - Stonefish - an advanced C++ simulation library designed for (but not limited to) marine robotics. GPL-3.0. active.
+- [MOOS-IvP](https://github.com/moos-ivp/moos-ivp) - MOOS-IvP is a set of modules for providing autonomy on robotic platforms, in particular autonomous marine vehicles. license not verified. active.
+- [VRX (Virtual RobotX)](https://github.com/osrf/vrx) - Virtual RobotX (VRX) resources. Apache-2.0. active.
+- [HoloOcean](https://byu-holoocean.github.io/holoocean-docs/) - HoloOcean is a marine robotics simulator from the BYU Field Robotic Systems Lab. The public docs are open; the source repository asks for a GitHub account linked to Epic Games. license not verified. no_repo_signal.
+- [HoloOcean ROS bridge](https://github.com/byu-holoocean/holoocean-ros) - ROS Bridge for HoloOcean MIT. active.
+- [Python Vehicle Simulator](https://github.com/cybergalactic/PythonVehicleSimulator) - The Python Vehicle Simulator is software that supplements the textbook "Handbook of Marine Craft Hydrodynamics and Motion Control," 2nd Edition, by T. I. Fossen, published in 2021 by John Wiley & Sons Ltd. MIT. active.
+- [ArduSub](https://www.ardusub.com/) - ArduSub license not verified. no_repo_signal.
 
 ## Space
 
@@ -69,6 +88,8 @@ Flight-qualified spacecraft buses, planetary rovers, ISS free-flyers, and Space 
 - [NASA Astrobee Robot Software](https://github.com/nasa/astrobee) - Onboard flight software, sparse vision localization, docking autonomy, and Gazebo simulator for NASA ISS free-flying Astrobee robots. Apache-2.0. maintained.
 - [Space ROS](https://github.com/space-ros/space-ros) - Qualification-focused ROS 2 distribution built on Jazzy with static-analysis verification tooling for flight and lunar robotics. Licensed per package. active.
 - [NASA Core Flight System (cFS)](https://github.com/nasa/cFS) - Reusable Apache-2.0 flight software framework deployed across flagship spacecraft, human spaceflight, and CubeSat missions. Apache-2.0. active.
+- [F´ Ground Data System](https://github.com/nasa/fprime-gds) - F´ Python Ground Data System (GDS). Apache-2.0. active.
+- [OceanWATERS](https://github.com/nasa/ow_simulator) - OceanWATERS license not verified. quiet.
 
 ## Humanoids
 
@@ -78,6 +99,24 @@ Bipedal locomotion, whole-body MPC, GPU sim-to-real RL, and generalist dexterous
 - [Unitree RL Gym (Go2, H1, G1 Locomotion)](https://github.com/unitreerobotics/unitree_rl_gym) - Official BSD-3-Clause reinforcement learning locomotion training and sim-to-sim (Isaac Gym -> MuJoCo) deployment repo for Unitree robots. BSD-3-Clause. maintained.
 - [OCS2 (Optimal Control for Switched Systems)](https://github.com/leggedrobotics/ocs2) - ETH Zurich legged robotics C++ toolbox solving continuous-time DDP, SQP-MPC, and whole-body torque control for quadrupeds and humanoids. BSD-3-Clause. active.
 - [Unitree SDK2 (DDS Low-Level Interface)](https://github.com/unitreerobotics/unitree_sdk2) - BSD-3-Clause C++ CycloneDDS robotics SDK for real-time joint torque control and state feedback on Unitree G1 humanoids and Go2 quadrupeds. BSD-3-Clause. active.
+- [NVIDIA Isaac GR00T](https://github.com/NVIDIA/Isaac-GR00T) - NVIDIA Isaac GR00T N1.7 -  A Foundation Model for Generalist Robots. Apache-2.0. active.
+- [Unitree RL Lab](https://github.com/unitreerobotics/unitree_rl_lab) - This is a repository for reinforcement learning implementation for Unitree robots, based on IsaacLab. Apache-2.0. active.
+- [unitree_mujoco](https://github.com/unitreerobotics/unitree_mujoco) - unitree_mujoco BSD-3-Clause. active.
+- [Unitree XR Teleoperate](https://github.com/unitreerobotics/xr_teleoperate) - This repository implements teleoperation of the Unitree humanoid robot using XR Devices. license not verified. active.
+- [unitree_lerobot](https://github.com/unitreerobotics/unitree_lerobot) - The unitree_il_lerobot open-source project is a modification of the LeRobot open-source training framework, enabling the training and testing of data collected using the dual-arm dexterous hands of Unitree's G1 robot. license not verified. active.
+- [Berkeley Humanoid Lite](https://github.com/HybridRobotics/berkeley-humanoid-lite) - Codebase for Berkeley Humanoid Lite MIT. active.
+- [rsl_rl](https://github.com/leggedrobotics/rsl_rl) - A fast and simple implementation of learning algorithms for robotics. license not verified. active.
+- [legged_gym](https://github.com/leggedrobotics/legged_gym) - Isaac Gym Environments for Legged Robots license not verified. quiet.
+- [Humanoid-Gym](https://github.com/roboterax/humanoid-gym) - Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer https://arxiv.org/abs/2404.05695 license not verified. quiet.
+- [grid_map](https://github.com/ANYbotics/grid_map) - Universal grid map library for mobile robotic mapping BSD-3-Clause. active.
+- [elevation_mapping_cupy](https://github.com/leggedrobotics/elevation_mapping_cupy) - Elevation Mapping on GPU. MIT. active.
+- [Spot ROS 2 Driver](https://github.com/rai-opensource/spot_ros2) - ROS 2 driver package for Boston Dynamics' Spot license not verified. active.
+- [Spot SDK](https://github.com/boston-dynamics/spot-sdk) - Spot SDK repo license not verified. active.
+- [CHAMP](https://github.com/chvmp/champ) - MIT Cheetah I Implementation BSD-3-Clause. quiet.
+- [dex-skydive](https://github.com/wxx7777/dex-skydive) - Bimanual dexterous manipulation benchmark & cockpit for Unitree H2 + Dual Sharpa Wave (58-DoF) across NVIDIA Isaac Lab 2.3 RTX & MuJoCo 3.5 MIT. active.
+- [UnifoLM-WBT-Dataset V3.0](https://huggingface.co/collections/unitreerobotics/unifolm-wbt-dataset-v30) - Unitree collection of G1 whole-body manipulation episodes. license not verified. no_repo_signal.
+- [OlympicBench](https://olympicbench.com/) - Benchmark where agents write controllers for a simulated humanoid in Olympic events. license not verified. no_repo_signal.
+- [HumanoidDojo Benchmark](https://humanoiddojo.github.io/) - Humanoid loco-manipulation benchmark with a public leaderboard. license not verified. no_repo_signal.
 
 ## Core stack
 
@@ -148,6 +187,60 @@ Shared middleware, simulation, perception, and control used across domains.
 - [MuJoCo MPC (MJPC Predictive Control)](https://github.com/google-deepmind/mujoco_mpc) - Interactive real-time predictive control framework from Google DeepMind running iLQG, gradient-descent, and MPPI over MuJoCo physics. Apache-2.0. active.
 - [Google Brax (JAX Accelerated Physics & RL)](https://github.com/google/brax) - Massively parallel rigid-body physics engine written natively in JAX for thousands-of-envs-per-second reinforcement learning. Apache-2.0. active.
 - [ROS 2 rmw_zenoh Middleware](https://github.com/ros2/rmw_zenoh) - Official Eclipse Zenoh RMW implementation for ROS 2 delivering low-overhead discovery over Wi-Fi, cellular WAN, and multi-robot fleets. Apache-2.0. active.
+- [Universal Robots ROS 2 Driver](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver) - Universal Robots ROS2 driver supporting CB3 and e-Series BSD-3-Clause. active.
+- [Franka ROS 2](https://github.com/frankarobotics/franka_ros2) - ROS 2 integration for Franka research robots Apache-2.0. active.
+- [Kinova Kortex ROS 2](https://github.com/Kinovarobotics/ros2_kortex) - ROS2 driver for the Gen3 Kinova robot arm license not verified. active.
+- [OpenMANIPULATOR](https://github.com/ROBOTIS-GIT/open_manipulator) - AI Manipulator and Open Manipulator Apache-2.0. active.
+- [OMPL](https://github.com/ompl/ompl) - The Open Motion Planning Library (OMPL) license not verified. active.
+- [cuRobo](https://github.com/NVlabs/curobo) - CUDA Accelerated Robot Library Apache-2.0. active.
+- [Diffusion Policy](https://github.com/real-stanford/diffusion_policy) - [RSS 2023] Diffusion Policy Visuomotor Policy Learning via Action Diffusion MIT. quiet.
+- [ACT](https://github.com/tonyzhaozh/act) - ACT MIT. quiet.
+- [ALOHA](https://github.com/tonyzhaozh/aloha) - ALOHA MIT. quiet.
+- [UMI](https://github.com/real-stanford/universal_manipulation_interface) - Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots MIT. active.
+- [ManiSkill](https://github.com/mani-skill/ManiSkill) - Manipulation Skill Framework, an open source GPU parallelized robotics simulator and benchmark Apache-2.0. active.
+- [robosuite](https://github.com/ARISE-Initiative/robosuite) - robosuite: A Modular Simulation Framework and Benchmark for Robot Learning license not verified. active.
+- [robomimic](https://github.com/ARISE-Initiative/robomimic) - robomimic: A Modular Framework for Robot Learning from Demonstration MIT. active.
+- [DROID Dataset](https://github.com/droid-dataset/droid) - Distributed Robot Interaction Dataset. license not verified. quiet.
+- [BridgeData V2](https://github.com/rail-berkeley/bridge_data_v2) - BridgeData V2 robot manipulation dataset from the RAIL lab at UC Berkeley. MIT. quiet.
+- [FoundationPose](https://github.com/NVlabs/FoundationPose) - [CVPR 2024 Highlight] FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects license not verified. active.
+- [GraspGen](https://github.com/NVlabs/GraspGen) - Official repo for GraspGen: A Diffusion-based Framework for 6-DOF Grasping license not verified. active.
+- [LIO-SAM](https://github.com/TixiaoShan/LIO-SAM) - LIO-SAM: Tightly-coupled Lidar Inertial Odometry via Smoothing and Mapping BSD-3-Clause. active.
+- [GLIM](https://github.com/koide3/glim) - GLIM: versatile and extensible point cloud-based 3D localization and mapping framework MIT. active.
+- [KISS-SLAM](https://github.com/PRBonn/kiss-slam) - A LiDAR SLAM system that just works MIT. active.
+- [FAST-LIVO2](https://github.com/hku-mars/FAST-LIVO2) - FAST-LIVO2: Fast, Direct LiDAR-Inertial-Visual Odometry GPL-2.0. active.
+- [RTAB-Map](https://github.com/introlab/rtabmap) - RTAB-Map library and standalone application license not verified. active.
+- [Kimera-VIO](https://github.com/MIT-SPARK/Kimera-VIO) - Visual Inertial Odometry with SLAM capabilities and 3D Mesh generation. BSD-2-Clause. active.
+- [Hydra](https://github.com/MIT-SPARK/Hydra) - A system for building 3D Scene Graphs from sensor data in real-time BSD-2-Clause. active.
+- [nvblox for ROS](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nvblox) - NVIDIA-accelerated 3D scene reconstruction and Nav2 local costmap provider using nvblox Apache-2.0. active.
+- [evo](https://github.com/MichaelGrupp/evo) - Python package for the evaluation of odometry and SLAM GPL-3.0. active.
+- [SAM 2](https://github.com/facebookresearch/sam2) - The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model. Apache-2.0. active.
+- [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2) - [NeurIPS 2024] Depth Anything V2. A More Capable Foundation Model for Monocular Depth Estimation Apache-2.0. active.
+- [FoundationStereo](https://github.com/NVlabs/FoundationStereo) - [CVPR 2025 Best Paper Nomination] FoundationStereo: Zero-Shot Stereo Matching license not verified. quiet.
+- [VGGT](https://github.com/facebookresearch/vggt) - [CVPR 2025 Best Paper Award] VGGT: Visual Geometry Grounded Transformer license not verified. active.
+- [COLMAP](https://github.com/colmap/colmap) - COLMAP - Structure-from-Motion and Multi-View Stereo license not verified. active.
+- [MuJoCo Playground](https://github.com/google-deepmind/mujoco_playground) - An open-source library for sim and real robot demos curated by the MuJoCo team. Apache-2.0. active.
+- [MuJoCo Warp](https://github.com/google-deepmind/mujoco_warp) - GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware. Apache-2.0. active.
+- [Newton](https://github.com/newton-physics/newton) - An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers. Apache-2.0. active.
+- [BEHAVIOR-1K](https://github.com/StanfordVL/BEHAVIOR-1K) - BEHAVIOR-1K: a platform for accelerating Embodied AI research. Join our Discord for support: https://discord.gg/bccR5vGFEx MIT. active.
+- [Ceres Solver](https://github.com/ceres-solver/ceres-solver) - A large scale non-linear optimization library license not verified. active.
+- [CasADi](https://github.com/casadi/casadi) - CasADi is a symbolic framework for numeric optimization implementing automatic differentiation in forward and reverse modes on sparse matrix-valued computational graphs. It supports self-contained C-code generation and interfaces state-of-the-art codes such as SUNDIALS, IPOPT etc. It can be used from C++, Python, Matlab/Octave, Julia or Javascript LGPL-3.0. active.
+- [acados](https://github.com/acados/acados) - Fast and embedded solvers for nonlinear optimal control and nonlinear model predictive control license not verified. active.
+- [Crocoddyl](https://github.com/loco-3d/crocoddyl) - Crocoddyl is an optimal control library for robot control under contact sequence. Its solver is based on various efficient Differential Dynamic Programming (DDP)-like algorithms BSD-3-Clause. active.
+- [Robotics Toolbox for Python](https://github.com/petercorke/robotics-toolbox-python) - Robotics Toolbox for Python MIT. active.
+- [VINS-Mono](https://github.com/HKUST-Aerial-Robotics/VINS-Mono) - A Robust and Versatile Monocular Visual-Inertial State Estimator GPL-3.0. quiet.
+- [LVI-SAM](https://github.com/TixiaoShan/LVI-SAM) - LVI-SAM: Tightly-coupled Lidar-Visual-Inertial Odometry via Smoothing and Mapping BSD-3-Clause. quiet.
+- [gz_ros2_control](https://github.com/ros-controls/gz_ros2_control) - Connect the latest version of Gazebo with ros2_control. Apache-2.0. active.
+- [ros2_control_demos](https://github.com/ros-controls/ros2_control_demos) - This repository aims at providing examples to illustrate ros2_control and ros2_controllers Apache-2.0. active.
+- [Fast DDS](https://github.com/eProsima/Fast-DDS) - The most complete DDS - Proven: Plenty of success cases. Looking for commercial support? Contact info@eprosima.com Apache-2.0. active.
+- [Zenoh](https://github.com/eclipse-zenoh/zenoh) - zenoh unifies data in motion, data in-use, data at rest and computations. It carefully blends traditional pub/sub with geo-distributed storages, queries and computations, while retaining a level of time and space efficiency that is well beyond any of the mainstream stacks. license not verified. active.
+- [micro-ROS Arduino](https://github.com/micro-ROS/micro_ros_arduino) - micro-ROS library for Arduino Apache-2.0. active.
+- [Python Control Systems Library](https://github.com/python-control/python-control) - The Python Control Systems Library is a Python module that implements basic operations for analysis and design of feedback control systems. BSD-3-Clause. active.
+- [SenseNova-RoboRSI-27B](https://github.com/OpenSenseNova/SenseNova-RoboRSI) - A unified framework for building, evaluating, and recursively improving embodied agents. 🚀 Apache-2.0. active.
+- [InSpatio-R2S2R](https://github.com/inspatio/InSpatio-R2S2R) - An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot deployment. Apache-2.0. active.
+- [AA-LIO](https://github.com/yandanshu/AA-LIO) - AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels BSD-3-Clause. active.
+- [ETA-RL-27B](https://github.com/OpenMOSS/OpenETA-RL) - OpenETA-RL: Embodied Agent RLVR Core, Clean MCP Evaluation, and Real-Robot Control Runtime license not verified. active.
+- [Kairos 3.2](https://github.com/kairos-agi/kairos32) - Kairos3.2: an agent-native foundation world-action model. Apache-2.0. active.
+- [Phai-E1](https://huggingface.co/PhaiModelLab/Phai-E1) - Phai robotics model card on Hugging Face. license not verified. no_repo_signal.
 
 ## Books and courses
 
@@ -163,23 +256,23 @@ Shared middleware, simulation, perception, and control used across domains.
 ### Aerial Robotics
 
 - [Small Unmanned Aircraft: Theory and Practice](https://press.princeton.edu/books/hardcover/9780691149219/small-unmanned-aircraft) - The definitive textbook on fixed-wing dynamics, Dubins paths, vector-field following, and EKF guidance.
-- [Introduction to Multicopter Design and Control](https://github.com/RFlySim/RflySim) - Practical propulsion selection, cascade PID control, and PX4/Simulink modeling for multirotors.
+- [Introduction to Multicopter Design and Control](https://doi.org/10.1007/978-981-10-3382-7) - Practical propulsion selection, cascade PID control, and PX4/Simulink modeling for multirotors.
 - [Visual Navigation for Autonomous Vehicles (VNAV)](https://vnav.mit.edu/) - Rigorous visual-inertial odometry, trajectory optimization, and onboard drone state estimation course.
 - [ROS-Aerial Working Group Education Landscape](https://github.com/ROS-Aerial/aerial_robotic_landscape) - Curated open map comparing PX4, ArduPilot, Crazyflie, simulation bridges, and aerial hardware.
 - [PX4 Autopilot Official Development & Offboard Docs](https://docs.px4.io/main/en/) - Up-to-date uXRCE-DDS ROS 2 architecture, EKF2 tuning, and safety fail-safe parameters.
 
 ### Water & Subsea Robotics
 
-- [Handbook of Marine Craft Hydrodynamics and Motion Control](https://github.com/cybergalactic/MSS) - The global reference for 6-DOF marine equations of motion, wave disturbances, and thruster allocation.
-- Underwater Robots (Springer Tracts in Advanced Robotics) - Detailed mathematical treatment of fault-tolerant thruster allocation, manipulator-vehicle coupling, and subsea docking.
+- [Handbook of Marine Craft Hydrodynamics and Motion Control](https://doi.org/10.1002/9781119994138) - The global reference for 6-DOF marine equations of motion, wave disturbances, and thruster allocation.
+- [Underwater Robots (Springer Tracts in Advanced Robotics)](https://doi.org/10.1007/978-3-319-77899-0) - Detailed mathematical treatment of fault-tolerant thruster allocation, manipulator-vehicle coupling, and subsea docking.
 - [MIT 2.680 — Marine Autonomy, Sensing & Communications](https://oceanai.mit.edu/2.680/syllabus/) - Premier university course on MOOS-IvP autonomy behaviors, acoustic communications, and multi-USV/UUV COLREGS missions.
 - [MOOS-IvP Open Autonomy Documentation & Helm Guide](https://oceanai.mit.edu/moos-ivp/pmwiki/pmwiki.php) - Standard non-ROS behavior-based backseat autonomy architecture used on naval and research AUVs.
 - [ArduSub & Blue Robotics Developer Guides](https://www.ardusub.com/) - Hands-on setup from dry-bench ESC testing through BlueOS extensions and tether network configuration.
 
 ### Space & Planetary Robotics
 
-- [NASA Core Flight System (cFS) & F Prime Architecture Manuals](https://fprime.jpl.nasa.gov/) - Official flight-proven software architecture guides covering OSAL, component code generation, and fault management.
-- Space Robotics (Chapter 55 — Springer Handbook of Robotics) - Foundational reference on orbital free-flyers, continuum capture dynamics, and planetary mobility mechanisms.
+- [NASA Core Flight System (cFS) & F Prime Architecture Manuals](https://nasa.github.io/fprime/) - Official flight-proven software architecture guides covering OSAL, component code generation, and fault management.
+- [Space Robotics (Chapter 55 — Springer Handbook of Robotics)](https://doi.org/10.1007/978-3-319-32552-1) - Foundational reference on orbital free-flyers, continuum capture dynamics, and planetary mobility mechanisms.
 - [Stanford AA274A — Principles of Robot Autonomy I](https://web.stanford.edu/class/aa274a/) - Covers aerospace autonomy pipelines from kinematics and EKF state estimation to probabilistic planning and vision.
 - [MIT 16.410 — Principles of Autonomy and Decision Making](https://ocw.mit.edu/courses/16-410-principles-of-autonomy-and-decision-making-fall-2010/) - Classic spacecraft model-based reasoning, temporal planning, and fault-diagnostic executives.
 - [Space ROS Curated Ecosystem & Awesome Space Robotics](https://space.ros.org/) - Traceable ROS 2 Jazzy space qualification builds alongside Space ROS & regolith simulation repos.
@@ -188,7 +281,7 @@ Shared middleware, simulation, perception, and control used across domains.
 
 - [Underactuated Robotics: Algorithms for Walking, Running, Swimming, Flying, and Manipulation](https://underactuated.csail.mit.edu/) - Open web textbook with executable notebooks covering SLIP walkers, LQR, trajectory optimization, and RL.
 - [Robotic Manipulation: Perception, Planning, and Control](https://manipulation.csail.mit.edu/) - Open companion text bridging 3D pose estimation, force control, and diffusion/VLA imitation learning.
-- Rigid Body Dynamics Algorithms - The mathematical bible for Featherstone ABA/RNEA spatial vector algebra powering Pinocchio and MuJoCo.
+- [Rigid Body Dynamics Algorithms](https://doi.org/10.1007/978-1-4899-7560-7) - The mathematical bible for Featherstone ABA/RNEA spatial vector algebra powering Pinocchio and MuJoCo.
 - [Stanford CS223A — Introduction to Robotics](https://web.stanford.edu/class/cs223a/) - Canonical whole-body operational space formulation, dynamics, and multi-DOF manipulator kinematics.
 - [SKKU IsaacLab Hands-On RL Tutorial](https://github.com/Lab-of-AI-and-Robotics/IsaacLab-Tutorial) - Step-by-step GPU vectorized locomotion and policy training workflow using current Isaac Lab APIs.
 - [MIT Underactuated Robotics Video Lectures](https://underactuated.csail.mit.edu/) - Full recorded lecture series matched chapter-for-chapter with the open textbook.
@@ -253,6 +346,7 @@ Shared middleware, simulation, perception, and control used across domains.
 - [REP-105 Coordinate frames for mobile platforms](https://www.ros.org/reps/rep-0105.html) - ROS. Free. map, odom, and base_link. Most navigation bugs on this site start with a broken frame tree.
 - [tf2 tutorials](https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Tf2-Main.html) - Open Robotics. Free. How ROS 2 stores and looks up transforms. Use the workbench TF tree tool after these pages.
 - [ROS Index](https://index.ros.org/) - Open Robotics. Free. Package index for ROS and ROS 2. Check the distro filter before you install a package from an old tutorial.
+- [MoveIt 2 Tutorials](https://moveit.picknik.ai/main/doc/tutorials/tutorials.html) - MoveIt. Free. Official MoveIt 2 tutorials for planning, perception, and robot setup.
 
 ### Starter projects
 
@@ -268,21 +362,35 @@ Shared middleware, simulation, perception, and control used across domains.
 - [Probabilistic Robotics](https://mitpress.mit.edu/9780262201629/probabilistic-robotics/) - MIT Press. Publisher. Thrun, Burgard, and Fox. Bayes filters, particle filters, and GraphSLAM. The publisher page blocked an automated check on 25 Dec 2026; confirm access on the destination site.
 - [Introduction to Autonomous Mobile Robots](https://mitpress.mit.edu/9780262015356/introduction-to-autonomous-mobile-robots/) - MIT Press. Publisher. Siegwart, Nourbakhsh, and Scaramuzza. The publisher page blocked an automated check on 25 Dec 2026; confirm access on the destination site.
 - [Small Unmanned Aircraft: Theory and Practice](https://press.princeton.edu/books/hardcover/9780691149219/small-unmanned-aircraft) - Princeton University Press. Publisher. Air-domain textbook already recorded on this site. The publisher page blocked an automated check on 25 Dec 2026; confirm access on the destination site.
+- [Feedback Systems](https://fbswiki.org/wiki/index.php/FBS) - Åström and Murray. Open text. Feedback Systems, second edition, with the public text and examples.
+- [Robotics, Vision and Control (Python)](https://github.com/petercorke/RVC3-python) - Peter Corke. Companion code. Python companion code for Robotics, Vision and Control, 3rd edition.
 
 ### Directories
 
 - [Robotics coursework list](https://github.com/mithi/robotics-coursework) - mithi. Free. Large public list of courses, books, and hands-on links. This wiki does not re-check every outbound item on that list.
 - [Get Into Robotics](https://getintorobotics.com/) - Akshet Patel. Free. Curated learning library with a start path: one course, one simulator, one open-source demo, then ROS 2.
 - [Getting started as a robotics software engineer](https://mikelikesrobots.github.io/blog/getting-started-robot-sw-eng/) - Mike Likes Robots. Free. Beginner essay: learn to program, use Git and Linux, then ROS and simulation. Hardware comes after that.
+- [Awesome Humanoid Robot Learning](https://github.com/YanjieZe/awesome-humanoid-robot-learning) - Yanjie Ze. Free. Paper list for humanoid robot learning, grouped by task.
+- [Awesome Robotics Libraries](https://github.com/jslee02/awesome-robotics-libraries) - Jeongseok Lee. Free. Curated list of robotics libraries.
 
 ### Paid training
 
 - [The Construct](https://www.theconstruct.ai/) - The Construct. Paid. Paid robotics courses and browser labs. Useful if you want a hosted ROS environment. This site does not resell or verify those courses.
 - [Learn Robotics & AI](https://www.learnroboticsandai.com/) - Learn Robotics & AI. Paid. Paid program covering Linux, Git, Docker, Python, C++, math, ROS 2, and project niches. Check the destination page for current enrolment terms.
+- [ROS-Industrial Training](https://industrial-training-master.readthedocs.io) - ROS-Industrial. Free. ROS-Industrial training exercises for industrial manipulators.
+
+### Communities
+
+- [Open Robotics Discourse](https://discourse.openrobotics.org/) - Open Robotics. Free. Community forum for ROS and Open Robotics projects.
+- [Robotics Stack Exchange](https://robotics.stackexchange.com/) - Stack Exchange. Free. Question and answer site for robotics engineering.
+
+## Landmark papers
+
+No landmark papers are recorded yet.
 
 ## Recent papers
 
-Checked 2026-12-25. Titles and links come from the public arXiv `cs.RO` feed. Abstracts are not copied.
+Checked 2026-12-29. Titles and links come from the public arXiv `cs.RO` feed. Abstracts are not copied.
 
 - [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454v1) - Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu. 2026-12-24.
 - [Motion World Models for Robot Control](https://arxiv.org/abs/2612.41448v1) - Xiang Li, Yichi Zhang, Kanchana Ranasinghe, Ryan Burgert. 2026-12-24.
@@ -307,7 +415,9 @@ Checked 2026-12-25. Titles and links come from the public arXiv `cs.RO` feed. Ab
 - [From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954v1) - Yichong Zhang, Jiayi Qian, Yanxiang Zhu, Zizhuo Wang. 2026-12-24.
 - [SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948v1) - Wenzhi He, Yang Li. 2026-12-24.
 - [Applications of world models in autonomous driving](https://arxiv.org/abs/2612.40879v1) - Zhengxian Chen, Pengyi Xiao, Boqi Li, Jiwei Yang. 2026-12-24.
-- [Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition](https://arxiv.org/abs/2612.40852v1) - Wenzhuo Liu, Yifan Duan, Qiannan Guo, Yunsheng Du. 2026-12-24.
+- [Mira-Action: Canonical Visual Action Maps for Robotic World Models](https://arxiv.org/abs/2612.36781) - Zeyuan He, Tianjia Liu, Yang-Tian Sun, Zehuan Huang, Rui Wang, Yan-Pei Cao, Li Jiang, Xiaojuan Qi. 2026-12-22.
+- [Act by Drawing: Robot Actions as Pixels for World Action Models](https://arxiv.org/abs/2612.32223) - Runzhong Huang, Jiayi Su, Xiaoqian Cheng, Mi Yan, Shengliang Deng, Xiaoguang Zhao, Zhizheng Zhang, He Wang. 2026-12-19.
+- [Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals](https://arxiv.org/abs/2612.28606) - Shuai Shao, Yao Li, Chenxi Li, Yuxuan Xiao, WeiKai Shi, Wuyang Zhang. 2026-12-17.
 
 ## Contributors
 

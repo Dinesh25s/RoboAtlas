@@ -1,14 +1,42 @@
 {
-  "checked": "2026-12-25",
+  "checked": "2026-12-29",
   "topics": [
-    { "id": "foundations", "label": "Foundations" },
-    { "id": "math", "label": "Math" },
-    { "id": "courses", "label": "Courses" },
-    { "id": "docs", "label": "Official docs" },
-    { "id": "projects", "label": "Starter projects" },
-    { "id": "books", "label": "Books" },
-    { "id": "directories", "label": "Directories" },
-    { "id": "training", "label": "Paid training" }
+    {
+      "id": "foundations",
+      "label": "Foundations"
+    },
+    {
+      "id": "math",
+      "label": "Math"
+    },
+    {
+      "id": "courses",
+      "label": "Courses"
+    },
+    {
+      "id": "docs",
+      "label": "Official docs"
+    },
+    {
+      "id": "projects",
+      "label": "Starter projects"
+    },
+    {
+      "id": "books",
+      "label": "Books"
+    },
+    {
+      "id": "directories",
+      "label": "Directories"
+    },
+    {
+      "id": "training",
+      "label": "Paid training"
+    },
+    {
+      "id": "communities",
+      "label": "Communities"
+    }
   ],
   "items": [
     {
@@ -126,7 +154,7 @@
       "provider": "Queensland University of Technology",
       "url": "https://robotacademy.net.au/",
       "access": "Free",
-      "note": "Peter Corke’s short lessons on robot geometry, vision, and control. A practical first course if a full university term is too long."
+      "note": "Peter Corke\u2019s short lessons on robot geometry, vision, and control. A practical first course if a full university term is too long."
     },
     {
       "id": "modern-robotics-coursera",
@@ -176,7 +204,7 @@
     {
       "id": "eth-ros-course",
       "topic": "courses",
-      "title": "Programming for Robotics — ROS",
+      "title": "Programming for Robotics \u2014 ROS",
       "provider": "ETH Zurich RSL",
       "url": "https://rsl.ethz.ch/education-students/lectures/ros.html",
       "access": "Free",
@@ -258,7 +286,7 @@
       "id": "liege-trs",
       "topic": "courses",
       "title": "Teaching robotics with a simulator",
-      "provider": "University of Liège",
+      "provider": "University of Li\u00e8ge",
       "url": "https://ulgrobotics.github.io/trs/index.html",
       "access": "Free",
       "note": "Open course recipe that starts in simulation. Matches the rule used on this site: finish a simulated workflow before hardware."
@@ -559,6 +587,78 @@
       "url": "https://www.learnroboticsandai.com/",
       "access": "Paid",
       "note": "Paid program covering Linux, Git, Docker, Python, C++, math, ROS 2, and project niches. Check the destination page for current enrolment terms."
+    },
+    {
+      "id": "awesome-humanoid-robot-learning",
+      "topic": "directories",
+      "title": "Awesome Humanoid Robot Learning",
+      "provider": "Yanjie Ze",
+      "url": "https://github.com/YanjieZe/awesome-humanoid-robot-learning",
+      "access": "Free",
+      "note": "Paper list for humanoid robot learning, grouped by task."
+    },
+    {
+      "id": "moveit2-tutorials",
+      "topic": "docs",
+      "title": "MoveIt 2 Tutorials",
+      "provider": "MoveIt",
+      "url": "https://moveit.picknik.ai/main/doc/tutorials/tutorials.html",
+      "access": "Free",
+      "note": "Official MoveIt 2 tutorials for planning, perception, and robot setup."
+    },
+    {
+      "id": "ros-industrial-training",
+      "topic": "training",
+      "title": "ROS-Industrial Training",
+      "provider": "ROS-Industrial",
+      "url": "https://industrial-training-master.readthedocs.io",
+      "access": "Free",
+      "note": "ROS-Industrial training exercises for industrial manipulators."
+    },
+    {
+      "id": "feedback-systems",
+      "topic": "books",
+      "title": "Feedback Systems",
+      "provider": "\u00c5str\u00f6m and Murray",
+      "url": "https://fbswiki.org/wiki/index.php/FBS",
+      "access": "Open text",
+      "note": "Feedback Systems, second edition, with the public text and examples."
+    },
+    {
+      "id": "rvc3-python",
+      "topic": "books",
+      "title": "Robotics, Vision and Control (Python)",
+      "provider": "Peter Corke",
+      "url": "https://github.com/petercorke/RVC3-python",
+      "access": "Companion code",
+      "note": "Python companion code for Robotics, Vision and Control, 3rd edition."
+    },
+    {
+      "id": "open-robotics-discourse",
+      "topic": "communities",
+      "title": "Open Robotics Discourse",
+      "provider": "Open Robotics",
+      "url": "https://discourse.openrobotics.org/",
+      "access": "Free",
+      "note": "Community forum for ROS and Open Robotics projects."
+    },
+    {
+      "id": "robotics-stack-exchange",
+      "topic": "communities",
+      "title": "Robotics Stack Exchange",
+      "provider": "Stack Exchange",
+      "url": "https://robotics.stackexchange.com/",
+      "access": "Free",
+      "note": "Question and answer site for robotics engineering."
+    },
+    {
+      "id": "awesome-robotics-libraries",
+      "topic": "directories",
+      "title": "Awesome Robotics Libraries",
+      "provider": "Jeongseok Lee",
+      "url": "https://github.com/jslee02/awesome-robotics-libraries",
+      "access": "Free",
+      "note": "Curated list of robotics libraries."
     }
   ]
 }

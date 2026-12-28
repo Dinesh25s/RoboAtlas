@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-25",
-  "note": "Public metadata only. Paper abstracts and repository source are not copied. Catalog GitHub records keep the star counts and activity labels already stored on 25 Dec 2026. A paper is kept only when its arXiv URL answered successfully on the check date.",
+  "checked": "2026-12-29",
+  "note": "Public metadata only. Paper abstracts and repository source are not copied. Catalog GitHub records keep the star counts and activity labels stored on each catalog record. A paper is kept only when its arXiv URL answered successfully on the check date.",
   "papers": [
     {
       "id": "2612.41454v1",
@@ -318,18 +318,57 @@
       "source": "arXiv"
     },
     {
-      "id": "2612.40852v1",
-      "title": "Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition",
-      "url": "https://arxiv.org/abs/2612.40852v1",
-      "published": "2026-12-24",
+      "id": "2612.36781v2",
+      "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
+      "url": "https://arxiv.org/abs/2612.36781",
+      "published": "2026-12-22",
       "authors": [
-        "Wenzhuo Liu",
-        "Yifan Duan",
-        "Qiannan Guo",
-        "Yunsheng Du"
+        "Zeyuan He",
+        "Tianjia Liu",
+        "Yang-Tian Sun",
+        "Zehuan Huang",
+        "Rui Wang",
+        "Yan-Pei Cao",
+        "Li Jiang",
+        "Xiaojuan Qi"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.32223v1",
+      "title": "Act by Drawing: Robot Actions as Pixels for World Action Models",
+      "url": "https://arxiv.org/abs/2612.32223",
+      "published": "2026-12-19",
+      "authors": [
+        "Runzhong Huang",
+        "Jiayi Su",
+        "Xiaoqian Cheng",
+        "Mi Yan",
+        "Shengliang Deng",
+        "Xiaoguang Zhao",
+        "Zhizheng Zhang",
+        "He Wang"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv"
+    },
+    {
+      "id": "2612.28606v2",
+      "title": "Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals",
+      "url": "https://arxiv.org/abs/2612.28606",
+      "published": "2026-12-17",
+      "authors": [
+        "Shuai Shao",
+        "Yao Li",
+        "Chenxi Li",
+        "Yuxuan Xiao",
+        "WeiKai Shi",
+        "Wuyang Zhang"
       ],
       "category": "cs.RO",
       "source": "arXiv"
     }
-  ]
+  ],
+  "landmark": []
 }

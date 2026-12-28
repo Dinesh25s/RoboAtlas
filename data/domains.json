@@ -78,7 +78,8 @@
         "audience": "learning_path",
         "companionUrl": "https://github.com/RFlySim/RflySim",
         "companionLabel": "RFlySim Companion Tools",
-        "note": "Practical propulsion selection, cascade PID control, and PX4/Simulink modeling for multirotors."
+        "note": "Practical propulsion selection, cascade PID control, and PX4/Simulink modeling for multirotors.",
+        "url": "https://doi.org/10.1007/978-981-10-3382-7"
       }
     ],
     "courses": [
@@ -120,14 +121,16 @@
         "audience": "production_ref",
         "companionUrl": "https://github.com/cybergalactic/MSS",
         "companionLabel": "GitHub Fossen MSS Library",
-        "note": "The global reference for 6-DOF marine equations of motion, wave disturbances, and thruster allocation."
+        "note": "The global reference for 6-DOF marine equations of motion, wave disturbances, and thruster allocation.",
+        "url": "https://doi.org/10.1002/9781119994138"
       },
       {
         "title": "Underwater Robots (Springer Tracts in Advanced Robotics)",
         "authors": "Gianluca Antonelli",
         "accessType": "Publisher Edition",
         "audience": "both",
-        "note": "Detailed mathematical treatment of fault-tolerant thruster allocation, manipulator-vehicle coupling, and subsea docking."
+        "note": "Detailed mathematical treatment of fault-tolerant thruster allocation, manipulator-vehicle coupling, and subsea docking.",
+        "url": "https://doi.org/10.1007/978-3-319-77899-0"
       }
     ],
     "courses": [
@@ -167,7 +170,7 @@
         "authors": "NASA Goddard Space Flight Center & Jet Propulsion Laboratory",
         "accessType": "Free Open Text",
         "audience": "both",
-        "url": "https://fprime.jpl.nasa.gov/",
+        "url": "https://nasa.github.io/fprime/",
         "companionUrl": "https://github.com/nasa/cFS/blob/main/README.md",
         "companionLabel": "NASA cFS Documentation",
         "note": "Official flight-proven software architecture guides covering OSAL, component code generation, and fault management."
@@ -177,7 +180,8 @@
         "authors": "Kazuya Yoshida, Brian Wilcox, Gerd Hirzinger, Roberto Lampariello",
         "accessType": "Publisher Edition",
         "audience": "production_ref",
-        "note": "Foundational reference on orbital free-flyers, continuum capture dynamics, and planetary mobility mechanisms."
+        "note": "Foundational reference on orbital free-flyers, continuum capture dynamics, and planetary mobility mechanisms.",
+        "url": "https://doi.org/10.1007/978-3-319-32552-1"
       }
     ],
     "courses": [
@@ -233,7 +237,8 @@
         "authors": "Roy Featherstone",
         "accessType": "Publisher Edition",
         "audience": "production_ref",
-        "note": "The mathematical bible for Featherstone ABA/RNEA spatial vector algebra powering Pinocchio and MuJoCo."
+        "note": "The mathematical bible for Featherstone ABA/RNEA spatial vector algebra powering Pinocchio and MuJoCo.",
+        "url": "https://doi.org/10.1007/978-1-4899-7560-7"
       }
     ],
     "courses": [
