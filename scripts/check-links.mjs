@@ -17,6 +17,7 @@ for (const stack of stacks) {
 }
 for (const item of library.items) add("library", item.id, item.url);
 for (const paper of papers.papers) add("paper", paper.id, paper.url);
+for (const paper of papers.landmark || []) add("landmark", paper.id, paper.url);
 for (const domain of domains) {
   for (const book of domain.books || []) add("book", `${domain.slug}:${book.title}`, book.url);
   for (const course of domain.courses || []) add("course", `${domain.slug}:${course.title}`, course.url);

@@ -19,6 +19,8 @@ GitHub Actions runs the same validate and link check every Monday.
 
 A new stack, book, course, paper, or tool needs a public URL. Record only facts you can point at. Do not invent star counts, licenses, prices, or hardware results.
 
+Landmark papers live in `data/papers.json` under `landmark`. Keep the daily `papers` feed separate. `npm run sync` copies wiki feeds, including landmark papers, and must not drop that list.
+
 ## Licenses
 
 - Scripts and schemas: MIT
