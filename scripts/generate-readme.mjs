@@ -44,6 +44,7 @@ const lines = [
   "- [Core stack](#core-stack)",
   "- [Books and courses](#books-and-courses)",
   "- [Library](#library)",
+  "- [Landmark papers](#landmark-papers)",
   "- [Recent papers](#recent-papers)",
   "- [Contributors](#contributors)",
   "- [Contribute](#contribute)",
@@ -93,7 +94,13 @@ if (!papers.landmark.length) {
   lines.push("No landmark papers are recorded yet.", "");
 } else {
   for (const paper of papers.landmark) {
-    lines.push(`- ${link(paper.title, paper.url)} - ${paper.authors.join(", ")}. ${paper.published}.`);
+    const why = paper.why ? ` ${paper.why}` : "";
+    const stacksForPaper = (paper.stackIds || [])
+      .map((id) => stacks.find((stack) => stack.id === id))
+      .filter(Boolean)
+      .map((stack) => link(stack.title, stack.url));
+    const related = stacksForPaper.length ? ` Related stacks: ${stacksForPaper.join(", ")}.` : "";
+    lines.push(`- ${link(paper.title, paper.url)} - ${paper.authors.join(", ")}. ${paper.published}.${why}${related}`);
   }
   lines.push("");
 }

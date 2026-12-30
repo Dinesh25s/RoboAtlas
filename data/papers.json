@@ -107,7 +107,7 @@
       "published": "2026-12-24",
       "authors": [
         "Wenxuan Ma",
-        "Jens Bei\u00dfwenger",
+        "Jens Beißwenger",
         "Anna Manasyan",
         "Georg Martius"
       ],
@@ -251,7 +251,7 @@
     },
     {
       "id": "2612.40976v1",
-      "title": "$\u03b7_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
+      "title": "$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
       "url": "https://arxiv.org/abs/2612.40976v1",
       "published": "2026-12-24",
       "authors": [
@@ -370,5 +370,293 @@
       "source": "arXiv"
     }
   ],
-  "landmark": []
+  "landmark": [
+    {
+      "id": "2211.07752v1",
+      "title": "Robot Operating System 2: Design, Architecture, and Uses In The Wild",
+      "url": "https://arxiv.org/abs/2211.07752",
+      "published": "2022-11-14",
+      "authors": [
+        "Steve Macenski",
+        "Tully Foote",
+        "Brian Gerkey",
+        "Chris Lalancette"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv",
+      "why": "Describes the ROS 2 architecture that current robot middleware, navigation, and manipulation stacks build on.",
+      "domain": "core-stack",
+      "tags": [
+        "ros2",
+        "middleware"
+      ],
+      "stackIds": [
+        "ros2",
+        "ros2-documentation"
+      ]
+    },
+    {
+      "id": "2003.00368v2",
+      "title": "The Marathon 2: A Navigation System",
+      "url": "https://arxiv.org/abs/2003.00368",
+      "published": "2020-03-01",
+      "authors": [
+        "Steve Macenski",
+        "Francisco Martín",
+        "Ruffin White",
+        "Jonatan Ginés Clavero"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv",
+      "why": "Introduces Nav2, the ROS 2 navigation system used for mapping, planning, and control on mobile robots.",
+      "domain": "ground",
+      "tags": [
+        "navigation",
+        "nav2"
+      ],
+      "stackIds": [
+        "nav2",
+        "nav2-documentation"
+      ]
+    },
+    {
+      "id": "1105.1186v1",
+      "title": "Sampling-based Algorithms for Optimal Motion Planning",
+      "url": "https://arxiv.org/abs/1105.1186",
+      "published": "2011-05-05",
+      "authors": [
+        "Sertac Karaman",
+        "Emilio Frazzoli"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv",
+      "why": "Introduces RRT*, an asymptotically optimal sampling-based planner used across robot motion-planning libraries.",
+      "domain": "core-stack",
+      "tags": [
+        "planning",
+        "rrt-star"
+      ],
+      "stackIds": [
+        "ompl",
+        "moveit-2"
+      ]
+    },
+    {
+      "id": "2007.11898v2",
+      "title": "ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial and Multi-Map SLAM",
+      "url": "https://arxiv.org/abs/2007.11898",
+      "published": "2020-07-23",
+      "authors": [
+        "Carlos Campos",
+        "Richard Elvira",
+        "Juan J. Gómez Rodríguez",
+        "José M. M. Montiel"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv",
+      "why": "Presents a visual, visual-inertial, and multi-map SLAM library that remains a reference for camera-based localization.",
+      "domain": "core-stack",
+      "tags": [
+        "slam",
+        "visual-inertial"
+      ],
+      "stackIds": [
+        "orb-slam3"
+      ]
+    },
+    {
+      "id": "2107.06829v1",
+      "title": "FAST-LIO2: Fast Direct LiDAR-inertial Odometry",
+      "url": "https://arxiv.org/abs/2107.06829",
+      "published": "2021-07-14",
+      "authors": [
+        "Wei Xu",
+        "Yixi Cai",
+        "Dongjiao He",
+        "Jiarong Lin"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv",
+      "why": "Shows a fast direct LiDAR-inertial odometry method used for mapping rigs and onboard localization.",
+      "domain": "core-stack",
+      "tags": [
+        "slam",
+        "lidar-inertial"
+      ],
+      "stackIds": [
+        "fast-lio",
+        "livox-ros-driver2"
+      ]
+    },
+    {
+      "id": "2007.00258v3",
+      "title": "LIO-SAM: Tightly-coupled Lidar Inertial Odometry via Smoothing and Mapping",
+      "url": "https://arxiv.org/abs/2007.00258",
+      "published": "2020-07-01",
+      "authors": [
+        "Tixiao Shan",
+        "Brendan Englot",
+        "Drew Meyers",
+        "Wei Wang"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv",
+      "why": "Presents tightly coupled LiDAR-inertial odometry with smoothing and mapping for ground and aerial robots.",
+      "domain": "core-stack",
+      "tags": [
+        "slam",
+        "lidar-inertial"
+      ],
+      "stackIds": [
+        "lio-sam",
+        "gtsam"
+      ]
+    },
+    {
+      "id": "2008.08835v2",
+      "title": "EGO-Planner: An ESDF-free Gradient-based Local Planner for Quadrotors",
+      "url": "https://arxiv.org/abs/2008.08835",
+      "published": "2020-08-20",
+      "authors": [
+        "Xin Zhou",
+        "Zhepei Wang",
+        "Hongkai Ye",
+        "Chao Xu"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv",
+      "why": "Describes an ESDF-free local planner for quadrotors that later aerial planning stacks still cite.",
+      "domain": "air",
+      "tags": [
+        "planning",
+        "quadrotor"
+      ],
+      "stackIds": [
+        "ego-planner-v2",
+        "fast-planner"
+      ]
+    },
+    {
+      "id": "1901.08652v1",
+      "title": "Learning agile and dynamic motor skills for legged robots",
+      "url": "https://arxiv.org/abs/1901.08652",
+      "published": "2019-01-24",
+      "authors": [
+        "Jemin Hwangbo",
+        "Joonho Lee",
+        "Alexey Dosovitskiy",
+        "Dario Bellicoso"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv",
+      "why": "Shows that reinforcement learning can produce agile ANYmal locomotion skills that transfer from simulation.",
+      "domain": "humanoids",
+      "tags": [
+        "legged",
+        "reinforcement-learning"
+      ],
+      "stackIds": [
+        "rsl-rl"
+      ]
+    },
+    {
+      "id": "2109.11978v3",
+      "title": "Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2109.11978",
+      "published": "2021-09-24",
+      "authors": [
+        "Nikita Rudin",
+        "David Hoeller",
+        "Philipp Reist",
+        "Marco Hutter"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv",
+      "why": "Introduces the massively parallel legged_gym training setup that made minutes-scale locomotion learning practical.",
+      "domain": "humanoids",
+      "tags": [
+        "legged",
+        "reinforcement-learning",
+        "simulation"
+      ],
+      "stackIds": [
+        "legged-gym",
+        "rsl-rl",
+        "isaac-lab"
+      ]
+    },
+    {
+      "id": "2303.04137v5",
+      "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+      "url": "https://arxiv.org/abs/2303.04137",
+      "published": "2023-03-07",
+      "authors": [
+        "Cheng Chi",
+        "Zhenjia Xu",
+        "Siyuan Feng",
+        "Eric Cousineau"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv",
+      "why": "Shows visuomotor policies learned by diffusing action sequences, a common baseline for robot imitation.",
+      "domain": "core-stack",
+      "tags": [
+        "imitation-learning",
+        "manipulation"
+      ],
+      "stackIds": [
+        "diffusion-policy"
+      ]
+    },
+    {
+      "id": "2304.13705v1",
+      "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+      "url": "https://arxiv.org/abs/2304.13705",
+      "published": "2023-04-23",
+      "authors": [
+        "Tony Z. Zhao",
+        "Vikash Kumar",
+        "Sergey Levine",
+        "Chelsea Finn"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv",
+      "why": "Introduces ACT and a low-cost bimanual hardware setup for fine-grained manipulation from demonstrations.",
+      "domain": "core-stack",
+      "tags": [
+        "imitation-learning",
+        "manipulation",
+        "low-cost"
+      ],
+      "stackIds": [
+        "act",
+        "aloha",
+        "so-arm100",
+        "lerobot"
+      ]
+    },
+    {
+      "id": "2406.09246v3",
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "url": "https://arxiv.org/abs/2406.09246",
+      "published": "2024-06-13",
+      "authors": [
+        "Moo Jin Kim",
+        "Karl Pertsch",
+        "Siddharth Karamcheti",
+        "Ted Xiao"
+      ],
+      "category": "cs.RO",
+      "source": "arXiv",
+      "why": "Releases an open vision-language-action model that maps camera observations and language to robot actions.",
+      "domain": "core-stack",
+      "tags": [
+        "vla",
+        "manipulation"
+      ],
+      "stackIds": [
+        "openvla"
+      ]
+    }
+  ]
 }
